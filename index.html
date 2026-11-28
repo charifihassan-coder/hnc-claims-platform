@@ -2382,8 +2382,9 @@
             <div style="font-size:12.5px; color:rgba(226,236,242,0.68);">Édition Bancassurance &bull; Supervision Humaine &amp; Gouvernance</div>
           </div>
         </div>
-        <div style="font-size:12.5px; color:rgba(226,236,242,0.72);">
-          Vitrine exécutive autonome &mdash; Aucun secret de fabrication divulgué
+        <div style="font-size:12.5px; color:rgba(226,236,242,0.78); text-align:right;">
+          <div>Contact privé (NDA) : <a href="mailto:charifi.hassan@gmail.com?subject=Demande%20de%20d%C3%A9monstration%20priv%C3%A9e%20(NDA)%20%E2%80%94%20HNC%20ENTERPRISE" style="color:#5EE5D6; font-weight:600; text-decoration:underline; text-underline-offset:3px;">charifi.hassan@gmail.com</a></div>
+          <div style="font-size:11.5px; color:rgba(226,236,242,0.62); margin-top:3px;">Vitrine exécutive autonome &mdash; Aucun secret de fabrication divulgué</div>
         </div>
       </div>
       <div class="footer-bottom">
@@ -2429,11 +2430,11 @@
         </form>
 
         <div class="brief-result" id="briefResult" role="status" aria-live="polite">
-          <strong>Demande prête à être transmise :</strong>
+          <strong>Demande prête à être envoyée à <a href="mailto:charifi.hassan@gmail.com" style="color:var(--emerald); text-decoration:underline;">charifi.hassan@gmail.com</a> :</strong>
           <pre id="briefText"></pre>
           <div style="display:flex; gap:10px; flex-wrap:wrap;">
             <button type="button" class="btn btn-primary" id="copyBriefBtn">Copier le récapitulatif</button>
-            <a class="btn btn-secondary" id="mailtoBriefLink" href="#">Ouvrir dans la messagerie</a>
+            <a class="btn btn-secondary" id="mailtoBriefLink" href="mailto:charifi.hassan@gmail.com">Ouvrir dans la messagerie</a>
           </div>
         </div>
       </div>
@@ -2552,7 +2553,7 @@
       briefText.textContent = summary;
       briefResult.classList.add("visible");
       mailtoLink.href =
-        "mailto:?subject=" +
+        "mailto:charifi.hassan@gmail.com?subject=" +
         encodeURIComponent("Demande de démonstration privée (NDA) — HNC ENTERPRISE | Plateforme Sinistres") +
         "&body=" +
         encodeURIComponent(summary);
