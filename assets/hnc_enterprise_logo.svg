@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" width="260" height="56" role="img" aria-label="HNC ENTERPRISE">
+  <defs>
+    <linearGradient id="hncBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071621"/>
+      <stop offset="62%" stop-color="#0C2636"/>
+      <stop offset="100%" stop-color="#004C3B"/>
+    </linearGradient>
+    <linearGradient id="hncEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38D6C7" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#006A4E" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="hncAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#56E8D8"/>
+      <stop offset="55%" stop-color="#00A896"/>
+      <stop offset="100%" stop-color="#007A5E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Architectural Sovereign Seal -->
+  <g transform="translate(4, 6)">
+    <rect x="0.75" y="0.75" width="42.5" height="42.5" rx="10.5" fill="url(#hncBg)" stroke="url(#hncEdge)" stroke-width="1.2"/>
+    <!-- Open C Sovereign Perimeter Frame -->
+    <path d="M 35 13.8 V 11 C 35 9.07 33.43 7.5 31.5 7.5 H 12.5 C 9.74 7.5 7.5 9.74 7.5 12.5 V 31.5 C 7.5 34.26 9.74 36.5 12.5 36.5 H 31.5 C 33.43 36.5 35 34.93 35 33 V 30.2"
+          fill="none" stroke="url(#hncAccent)" stroke-width="2" stroke-linecap="round"/>
+    <!-- Precision Control Node -->
+    <circle cx="35" cy="22" r="1.85" fill="#56E8D8"/>
+    <!-- Inner Geometric H-N Monolith -->
+    <rect x="13.2" y="13" width="3.9" height="18" rx="1.1" fill="#FFFFFF"/>
+    <rect x="26.5" y="13" width="3.9" height="18" rx="1.1" fill="#FFFFFF"/>
+    <path d="M 17.1 20.1 H 26.5 V 23.9 H 17.1 Z" fill="url(#hncAccent)"/>
+    <path d="M 17.1 13.4 L 26.5 24.4 V 28.4 L 17.1 17.4 Z" fill="#56E8D8" fill-opacity="0.34"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="61" y="29" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" letter-spacing="3.2" fill="#071621">HNC</text>
+  <text x="62" y="44" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="700" letter-spacing="3.4" fill="#006A4E">ENTERPRISE</text>
+</svg>

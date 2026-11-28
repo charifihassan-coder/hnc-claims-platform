@@ -1,0 +1,2575 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="HNC ENTERPRISE — Plateforme souveraine d'aide à l'instruction, d'arbitrage contractuel et de gouvernance des sinistres — Édition Bancassurance.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HNC ENTERPRISE — Plateforme Souveraine d'Instruction &amp; d'Arbitrage Sinistres">
+<meta property="og:description" content="Instruction documentaire, maîtrise contractuelle et gouvernance financière 4-Yeux conçues pour la bancassurance. Déploiement 100 % souverain.">
+<meta property="og:url" content="https://charifihassan-coder.github.io/hnc-claims-platform/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2044%2044%22%3E%3Crect%20width%3D%2244%22%20height%3D%2244%22%20rx%3D%2211%22%20fill%3D%22%23071621%22/%3E%3Cpath%20d%3D%22M35%2013.8V11c0-1.93-1.57-3.5-3.5-3.5h-19C9.74%207.5%207.5%209.74%207.5%2012.5v19c0%202.76%202.24%205%205%205h19c1.93%200%203.5-1.57%203.5-3.5v-2.8%22%20fill%3D%22none%22%20stroke%3D%22%2300A896%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2222%22%20r%3D%222%22%20fill%3D%22%2356E8D8%22/%3E%3Crect%20x%3D%2213.2%22%20y%3D%2213%22%20width%3D%223.9%22%20height%3D%2218%22%20rx%3D%221.1%22%20fill%3D%22%23FFFFFF%22/%3E%3Crect%20x%3D%2226.5%22%20y%3D%2213%22%20width%3D%223.9%22%20height%3D%2218%22%20rx%3D%221.1%22%20fill%3D%22%23FFFFFF%22/%3E%3Crect%20x%3D%2217.1%22%20y%3D%2220.1%22%20width%3D%229.4%22%20height%3D%223.8%22%20fill%3D%22%2338D6C7%22/%3E%3C/svg%3E">
+<title>HNC ENTERPRISE — Plateforme Souveraine d'Instruction &amp; d'Arbitrage Sinistres</title>
+<style>
+  :root {
+    --ink: #071621;
+    --ink-soft: #132838;
+    --ink-muted: #4B5B68;
+    --ink-subtle: #667785;
+    --emerald: #006A4E;
+    --emerald-deep: #00523C;
+    --emerald-soft: #E8F4F0;
+    --teal: #009597;
+    --teal-soft: #E6F5F5;
+    --crimson: #C81E32;
+    --crimson-soft: #FDF0F2;
+    --amber: #B45309;
+    --amber-soft: #FEF6E7;
+    --info: #1D5A8A;
+    --info-soft: #EAF2FA;
+    --bg-page: #FFFFFF;
+    --bg-alabaster: #F7F9FA;
+    --bg-slate: #F1F5F7;
+    --line: #DDE5E8;
+    --line-strong: #C5D2D7;
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 22px;
+    --shadow-sm: 0 2px 10px rgba(7, 22, 33, 0.04);
+    --shadow-md: 0 14px 38px rgba(7, 22, 33, 0.07);
+    --shadow-lg: 0 28px 68px rgba(7, 22, 33, 0.12);
+    --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg-page);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: rgba(0, 106, 78, 0.16);
+    color: var(--ink);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--emerald);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 clamp(20px, 3.2vw, 36px);
+  }
+
+  section[id] {
+    scroll-margin-top: 88px;
+  }
+
+  /* =========================================================
+     TOP INSTITUTIONAL BAR & STICKY NAVIGATION
+     ========================================================= */
+  .topbar {
+    background: var(--ink);
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 12px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 36px;
+    padding: 6px 0;
+    flex-wrap: wrap;
+  }
+
+  .topbar-dot {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .topbar-dot::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--teal);
+    box-shadow: 0 0 0 3px rgba(0, 149, 151, 0.28);
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 74px;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    flex-shrink: 0;
+  }
+
+  .hnc-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+  }
+
+  .hnc-mark {
+    width: 42px;
+    height: 42px;
+    display: block;
+    flex-shrink: 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 14px rgba(7, 22, 33, 0.14);
+  }
+
+  .hnc-wordmark {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1;
+    gap: 4px;
+  }
+
+  .hnc-name {
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+    color: var(--ink);
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .hnc-sub {
+    font-family: var(--font-sans);
+    font-size: 8.8px;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    color: var(--emerald);
+    text-transform: uppercase;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .hnc-logo-dark .hnc-mark {
+    width: 40px;
+    height: 40px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.34);
+  }
+
+  .hnc-logo-dark .hnc-name {
+    color: #FFFFFF;
+    font-size: 17px;
+  }
+
+  .hnc-logo-dark .hnc-sub {
+    color: #5EE5D6;
+  }
+
+  .brand-divider {
+    width: 1px;
+    height: 28px;
+    background: var(--line-strong);
+    flex-shrink: 0;
+  }
+
+  .brand-meta {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+  }
+
+  .brand-title {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  .brand-sub {
+    font-size: 12px;
+    color: var(--ink-subtle);
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-links a {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--ink-muted);
+    transition: color 180ms var(--ease);
+    padding: 6px 0;
+    position: relative;
+    white-space: nowrap;
+  }
+
+  .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    background: var(--emerald);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 220ms var(--ease);
+  }
+
+  .nav-links a:hover {
+    color: var(--ink);
+  }
+
+  .nav-links a:hover::after {
+    transform: scaleX(1);
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    padding: 13px 22px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 180ms var(--ease), background-color 180ms var(--ease), border-color 180ms var(--ease), box-shadow 180ms var(--ease), color 180ms var(--ease);
+    white-space: nowrap;
+  }
+
+  .btn:active {
+    transform: translateY(1px);
+  }
+
+  .btn-primary {
+    background: var(--emerald);
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(0, 106, 78, 0.22);
+  }
+
+  .btn-primary:hover {
+    background: var(--emerald-deep);
+    box-shadow: 0 10px 24px rgba(0, 106, 78, 0.28);
+    transform: translateY(-1px);
+  }
+
+  .btn-secondary {
+    background: #FFFFFF;
+    color: var(--ink);
+    border-color: var(--line-strong);
+  }
+
+  .btn-secondary:hover {
+    background: var(--bg-alabaster);
+    border-color: var(--ink);
+  }
+
+  .btn-ghost-dark {
+    background: rgba(255, 255, 255, 0.08);
+    color: #FFFFFF;
+    border-color: rgba(255, 255, 255, 0.22);
+  }
+
+  .btn-ghost-dark:hover {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.45);
+  }
+
+  .mobile-menu-btn {
+    display: none;
+    background: #FFFFFF;
+    border: 1px solid var(--line-strong);
+    color: var(--ink);
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .mobile-drawer {
+    display: none;
+    border-top: 1px solid var(--line);
+    background: #FFFFFF;
+    padding: 16px 0 22px;
+  }
+
+  .mobile-drawer.open {
+    display: block;
+  }
+
+  .mobile-drawer ul {
+    list-style: none;
+    margin: 0 0 16px;
+    padding: 0;
+    display: grid;
+    gap: 6px;
+  }
+
+  .mobile-drawer a {
+    display: block;
+    padding: 10px 4px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    border-bottom: 1px solid var(--bg-slate);
+  }
+
+  /* =========================================================
+     HERO SECTION — ARCHITECTURAL EDITORIAL
+     ========================================================= */
+  .hero {
+    position: relative;
+    padding: clamp(56px, 7vw, 96px) 0 clamp(48px, 6vw, 84px);
+    background:
+      radial-gradient(900px 420px at 88% 8%, rgba(0, 149, 151, 0.07), transparent 65%),
+      radial-gradient(760px 380px at 8% 12%, rgba(0, 106, 78, 0.055), transparent 65%),
+      linear-gradient(180deg, #FAFCFC 0%, #FFFFFF 100%);
+    border-bottom: 1px solid var(--line);
+    overflow: hidden;
+  }
+
+  .hero-grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(7, 22, 33, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(7, 22, 33, 0.035) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 30%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 30%, transparent 100%);
+    pointer-events: none;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 860px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--emerald);
+    background: var(--emerald-soft);
+    border: 1px solid rgba(0, 106, 78, 0.18);
+    padding: 7px 14px;
+    border-radius: 999px;
+    margin-bottom: 24px;
+  }
+
+  .eyebrow-bar {
+    width: 14px;
+    height: 2px;
+    background: var(--emerald);
+    display: inline-block;
+  }
+
+  .hero h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(2.25rem, 4.7vw, 3.85rem);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin: 0 0 22px;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--emerald);
+  }
+
+  .hero-lead {
+    font-size: clamp(1.04rem, 1.5vw, 1.2rem);
+    line-height: 1.65;
+    color: var(--ink-muted);
+    max-width: 68ch;
+    margin: 0 auto 34px;
+  }
+
+  .hero-cta-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 52px;
+  }
+
+  /* Proof Metrics Strip */
+  .proof-strip {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+  }
+
+  .proof-item {
+    padding: 22px 24px;
+    border-right: 1px solid var(--line);
+    text-align: left;
+  }
+
+  .proof-item:last-child {
+    border-right: none;
+  }
+
+  .proof-value {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .proof-accent {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background: var(--emerald);
+    flex-shrink: 0;
+  }
+
+  .proof-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 3px;
+  }
+
+  .proof-desc {
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: var(--ink-subtle);
+  }
+
+  /* =========================================================
+     SECTION COMMONS
+     ========================================================= */
+  section.band {
+    padding: clamp(64px, 7.5vw, 108px) 0;
+  }
+
+  section.band-alt {
+    background: var(--bg-alabaster);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  section.band-dark {
+    background: var(--ink);
+    color: #FFFFFF;
+    position: relative;
+    overflow: hidden;
+  }
+
+  section.band-dark::before {
+    content: "";
+    position: absolute;
+    width: 620px;
+    height: 620px;
+    border-radius: 50%;
+    border: 70px solid rgba(0, 149, 151, 0.09);
+    right: -220px;
+    top: -220px;
+    pointer-events: none;
+  }
+
+  .section-head {
+    max-width: 720px;
+    margin-bottom: 48px;
+  }
+
+  .section-head-center {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .section-kicker {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--emerald);
+    margin-bottom: 12px;
+    display: inline-block;
+  }
+
+  .band-dark .section-kicker {
+    color: #5CE0D8;
+  }
+
+  .section-title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.75rem, 3.2vw, 2.65rem);
+    font-weight: 600;
+    line-height: 1.16;
+    letter-spacing: -0.02em;
+    margin: 0 0 16px;
+    color: var(--ink);
+  }
+
+  .band-dark .section-title {
+    color: #FFFFFF;
+  }
+
+  .section-sub {
+    font-size: 16.5px;
+    line-height: 1.65;
+    color: var(--ink-muted);
+    margin: 0;
+  }
+
+  .band-dark .section-sub {
+    color: rgba(226, 236, 242, 0.78);
+  }
+
+  /* =========================================================
+     INTERACTIVE PRODUCT SHOWCASE (BLACK-BOX EXECUTIVE MOCKUP)
+     ========================================================= */
+  .showcase-shell {
+    background: #FFFFFF;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+  }
+
+  .showcase-chrome {
+    background: var(--ink);
+    color: #FFFFFF;
+    padding: 14px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .chrome-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .chrome-dots {
+    display: inline-flex;
+    gap: 6px;
+  }
+
+  .chrome-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.25);
+  }
+
+  .chrome-dots span:first-child {
+    background: var(--teal);
+  }
+
+  .chrome-title {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: rgba(255, 255, 255, 0.92);
+  }
+
+  .chrome-badge {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(0, 149, 151, 0.2);
+    border: 1px solid rgba(92, 224, 216, 0.35);
+    color: #A7F3EE;
+  }
+
+  .showcase-tabs {
+    display: flex;
+    align-items: stretch;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg-alabaster);
+    overflow-x: auto;
+  }
+
+  .showcase-tab {
+    flex: 1 1 0;
+    min-width: 210px;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    padding: 18px 22px;
+    text-align: left;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    transition: background-color 180ms var(--ease), border-color 180ms var(--ease);
+  }
+
+  .showcase-tab:hover {
+    background: rgba(0, 106, 78, 0.04);
+  }
+
+  .showcase-tab[aria-selected="true"] {
+    background: #FFFFFF;
+    border-bottom-color: var(--emerald);
+  }
+
+  .tab-step {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--emerald);
+    margin-bottom: 3px;
+  }
+
+  .tab-name {
+    display: block;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .tab-hint {
+    display: block;
+    font-size: 12.5px;
+    color: var(--ink-subtle);
+    margin-top: 2px;
+  }
+
+  .showcase-body {
+    padding: clamp(20px, 3vw, 34px);
+    background: #FFFFFF;
+  }
+
+  .showcase-panel {
+    display: none;
+    animation: fadeSlide 260ms var(--ease);
+  }
+
+  .showcase-panel.active {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  @keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .ui-card {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 20px 22px;
+  }
+
+  .ui-card-soft {
+    background: var(--bg-alabaster);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 20px 22px;
+  }
+
+  .ui-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+    flex-wrap: wrap;
+  }
+
+  .ui-card-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0;
+  }
+
+  .mono-ref {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 11px;
+    border-radius: 999px;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .pill::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+  }
+
+  .pill-ok {
+    background: var(--emerald-soft);
+    color: var(--emerald-deep);
+  }
+
+  .pill-ok::before {
+    border-radius: 50%;
+    background: var(--emerald);
+  }
+
+  .pill-warn {
+    background: var(--amber-soft);
+    color: var(--amber);
+  }
+
+  .pill-warn::before {
+    transform: rotate(45deg);
+    background: var(--amber);
+  }
+
+  .pill-info {
+    background: var(--info-soft);
+    color: var(--info);
+  }
+
+  .pill-info::before {
+    border-radius: 50%;
+    background: var(--info);
+  }
+
+  .check-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+
+  .check-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    background: var(--bg-alabaster);
+    border: 1px solid var(--line);
+    font-size: 13.5px;
+  }
+
+  .check-row-label {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .check-row-meta {
+    display: block;
+    font-size: 12px;
+    color: var(--ink-subtle);
+    font-weight: 400;
+    margin-top: 2px;
+  }
+
+  .stepper-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .step-box {
+    padding: 10px 10px;
+    border-radius: 9px;
+    border: 1px solid var(--line);
+    background: var(--bg-alabaster);
+    font-size: 12px;
+  }
+
+  .step-box.done {
+    background: var(--emerald-soft);
+    border-color: rgba(0, 106, 78, 0.25);
+  }
+
+  .step-box.current {
+    background: #FFFFFF;
+    border: 2px solid var(--emerald);
+  }
+
+  .step-num {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--emerald);
+    display: block;
+  }
+
+  .step-lbl {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .clause-box {
+    background: #FFFFFF;
+    border-left: 3px solid var(--emerald);
+    border-top: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    border-radius: 0 10px 10px 0;
+    padding: 14px 16px;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    margin: 14px 0;
+  }
+
+  .clause-ref {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--emerald);
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  .metric-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+  }
+
+  .mini-kpi {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px;
+  }
+
+  .mini-kpi.selected {
+    border: 2px solid var(--emerald);
+  }
+
+  .mini-kpi-lbl {
+    font-size: 12px;
+    color: var(--ink-subtle);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .mini-kpi-val {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .visa-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 16px;
+    border-radius: 10px;
+    background: var(--ink);
+    color: #FFFFFF;
+    font-size: 13px;
+    margin-top: 14px;
+    flex-wrap: wrap;
+  }
+
+  .visa-bar strong {
+    color: #7BF0E7;
+  }
+
+  .bar-track {
+    height: 8px;
+    border-radius: 999px;
+    background: var(--line);
+    overflow: hidden;
+    margin-top: 6px;
+  }
+
+  .bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--emerald);
+  }
+
+  .audit-feed {
+    display: grid;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .audit-line {
+    display: grid;
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 12px;
+    font-size: 13px;
+    padding: 10px 12px;
+    border-radius: 9px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    align-items: baseline;
+  }
+
+  .audit-time {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--ink-subtle);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* =========================================================
+     4 VALUE PILLARS (EDITORIAL GRID)
+     ========================================================= */
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .pillar-card {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 32px 30px;
+    transition: border-color 200ms var(--ease), box-shadow 200ms var(--ease), transform 200ms var(--ease);
+  }
+
+  .pillar-card:hover {
+    border-color: rgba(0, 106, 78, 0.45);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+  }
+
+  .pillar-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+
+  .pillar-index {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--emerald);
+    letter-spacing: 0.08em;
+  }
+
+  .pillar-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: var(--emerald-soft);
+    color: var(--emerald);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pillar-card h3 {
+    font-family: var(--font-serif);
+    font-size: 1.38rem;
+    font-weight: 600;
+    margin: 0 0 12px;
+    color: var(--ink);
+    line-height: 1.25;
+  }
+
+  .pillar-card p {
+    margin: 0 0 18px;
+    font-size: 15px;
+    color: var(--ink-muted);
+    line-height: 1.65;
+  }
+
+  .pillar-points {
+    list-style: none;
+    margin: 0;
+    padding: 16px 0 0;
+    border-top: 1px solid var(--line);
+    display: grid;
+    gap: 8px;
+  }
+
+  .pillar-points li {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .pillar-points li::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--teal);
+    flex-shrink: 0;
+  }
+
+  /* =========================================================
+     SOVEREIGNTY & TRUST (DARK MARINE INK BAND)
+     ========================================================= */
+  .trust-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .trust-card {
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-md);
+    padding: 28px;
+    transition: border-color 200ms var(--ease), background-color 200ms var(--ease);
+  }
+
+  .trust-card:hover {
+    border-color: rgba(92, 224, 216, 0.45);
+    background: rgba(255, 255, 255, 0.07);
+  }
+
+  .trust-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: #7BF0E7;
+    letter-spacing: 0.06em;
+    margin-bottom: 12px;
+  }
+
+  .trust-card h3 {
+    font-family: var(--font-serif);
+    font-size: 1.28rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin: 0 0 10px;
+  }
+
+  .trust-card p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: rgba(226, 236, 242, 0.8);
+  }
+
+  .compliance-ribbon {
+    position: relative;
+    z-index: 2;
+    margin-top: 32px;
+    padding: 20px 26px;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(0, 106, 78, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .compliance-ribbon-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #FFFFFF;
+  }
+
+  .compliance-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .compliance-badge {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    background: rgba(7, 22, 33, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #E6F7F5;
+  }
+
+  /* =========================================================
+     EXECUTIVE STAKEHOLDER SWITCHER
+     ========================================================= */
+  .persona-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .persona-btn {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: #FFFFFF;
+    color: var(--ink-muted);
+    border: 1px solid var(--line-strong);
+    cursor: pointer;
+    transition: all 180ms var(--ease);
+  }
+
+  .persona-btn:hover {
+    color: var(--ink);
+    border-color: var(--ink);
+  }
+
+  .persona-btn[aria-selected="true"] {
+    background: var(--emerald);
+    color: #FFFFFF;
+    border-color: var(--emerald);
+    box-shadow: 0 6px 16px rgba(0, 106, 78, 0.22);
+  }
+
+  .persona-stage {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: clamp(24px, 3.5vw, 40px);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .persona-panel {
+    display: none;
+    animation: fadeSlide 240ms var(--ease);
+  }
+
+  .persona-panel.active {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 32px;
+    align-items: center;
+  }
+
+  .persona-panel h3 {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin: 0 0 14px;
+    line-height: 1.25;
+  }
+
+  .persona-panel p {
+    font-size: 15.5px;
+    color: var(--ink-muted);
+    margin: 0 0 22px;
+    line-height: 1.65;
+  }
+
+  .persona-outcomes {
+    display: grid;
+    gap: 12px;
+  }
+
+  .outcome-box {
+    padding: 16px 18px;
+    border-radius: 12px;
+    background: var(--bg-alabaster);
+    border: 1px solid var(--line);
+  }
+
+  .outcome-box strong {
+    display: block;
+    font-size: 14px;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+
+  .outcome-box span {
+    font-size: 13.5px;
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+
+  /* =========================================================
+     DEPLOYMENT JOURNEY (3 CONTROLLED STAGES)
+     ========================================================= */
+  .stages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .stage-card {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 28px 26px;
+    position: relative;
+  }
+
+  .stage-num {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--emerald);
+    background: var(--emerald-soft);
+    display: inline-block;
+    padding: 5px 11px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+
+  .stage-card h3 {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 10px;
+    color: var(--ink);
+  }
+
+  .stage-card p {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--ink-muted);
+    line-height: 1.6;
+  }
+
+  /* =========================================================
+     EXECUTIVE CTA BANNER & FOOTER
+     ========================================================= */
+  .cta-box {
+    background: linear-gradient(125deg, var(--emerald) 0%, #007A68 58%, var(--teal) 100%);
+    color: #FFFFFF;
+    border-radius: var(--radius-lg);
+    padding: clamp(36px, 5vw, 60px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    flex-wrap: wrap;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .cta-box::after {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    border: 56px solid rgba(255, 255, 255, 0.11);
+    right: -130px;
+    bottom: -180px;
+    pointer-events: none;
+  }
+
+  .cta-copy {
+    position: relative;
+    z-index: 2;
+    max-width: 620px;
+  }
+
+  .cta-copy h2 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.65rem, 3vw, 2.35rem);
+    font-weight: 600;
+    line-height: 1.18;
+    margin: 0 0 12px;
+  }
+
+  .cta-copy p {
+    margin: 0;
+    font-size: 15.5px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+  }
+
+  .cta-actions {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .btn-white {
+    background: #FFFFFF;
+    color: var(--ink);
+    box-shadow: 0 8px 22px rgba(7, 22, 33, 0.18);
+  }
+
+  .btn-white:hover {
+    background: #F4F8F7;
+    transform: translateY(-1px);
+  }
+
+  .site-footer {
+    background: var(--ink);
+    color: rgba(226, 236, 242, 0.78);
+    padding: 46px 0 36px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 13.5px;
+  }
+
+  .footer-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    margin-bottom: 22px;
+  }
+
+  .footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .footer-brand-divider {
+    width: 1px;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.16);
+    flex-shrink: 0;
+  }
+
+  .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 12.5px;
+    color: rgba(226, 236, 242, 0.62);
+  }
+
+  /* =========================================================
+     PRIVATE DEMO MODAL (NDA)
+     ========================================================= */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(7, 22, 33, 0.66);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .modal-card {
+    width: 100%;
+    max-width: 540px;
+    background: #FFFFFF;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    animation: fadeSlide 200ms var(--ease);
+  }
+
+  .modal-head {
+    background: var(--ink);
+    color: #FFFFFF;
+    padding: 20px 24px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .modal-head h3 {
+    font-family: var(--font-serif);
+    font-size: 1.35rem;
+    margin: 0 0 4px;
+  }
+
+  .modal-head p {
+    margin: 0;
+    font-size: 13px;
+    color: rgba(226, 236, 242, 0.78);
+  }
+
+  .modal-close {
+    background: rgba(255, 255, 255, 0.12);
+    border: none;
+    color: #FFFFFF;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .modal-close:hover {
+    background: rgba(255, 255, 255, 0.22);
+  }
+
+  .modal-body {
+    padding: 24px;
+  }
+
+  .field {
+    margin-bottom: 16px;
+  }
+
+  .field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    width: 100%;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color: var(--ink);
+    background: #FFFFFF;
+    border: 1px solid var(--line-strong);
+    border-radius: 9px;
+    padding: 11px 13px;
+  }
+
+  .field input:focus,
+  .field select:focus,
+  .field textarea:focus {
+    outline: 2px solid var(--emerald);
+    outline-offset: 1px;
+    border-color: var(--emerald);
+  }
+
+  .brief-result {
+    display: none;
+    margin-top: 16px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: var(--emerald-soft);
+    border: 1px solid rgba(0, 106, 78, 0.25);
+    font-size: 13px;
+    color: var(--ink);
+  }
+
+  .brief-result.visible {
+    display: block;
+  }
+
+  .brief-result pre {
+    margin: 8px 0 12px;
+    white-space: pre-wrap;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--ink-soft);
+    background: #FFFFFF;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+  }
+
+  /* =========================================================
+     RESPONSIVE
+     ========================================================= */
+  @media (max-width: 1260px) {
+    .nav-inner {
+      gap: 14px;
+    }
+    .brand {
+      gap: 10px;
+    }
+    .nav-links {
+      gap: 16px;
+    }
+    .nav-actions .btn {
+      padding: 12px 16px;
+      font-size: 13.5px;
+    }
+  }
+
+  @media (max-width: 1140px) {
+    .nav-links,
+    .nav-actions {
+      display: none;
+    }
+    .mobile-menu-btn {
+      display: inline-flex;
+    }
+  }
+
+  @media (max-width: 980px) {
+    .proof-strip {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .proof-item:nth-child(2) {
+      border-right: none;
+    }
+    .proof-item:nth-child(1),
+    .proof-item:nth-child(2) {
+      border-bottom: 1px solid var(--line);
+    }
+    .showcase-panel.active,
+    .pillars-grid,
+    .trust-grid,
+    .persona-panel.active,
+    .stages-grid {
+      grid-template-columns: 1fr;
+    }
+    .stepper-4 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 600px) {
+    .topbar-secondary {
+      display: none;
+    }
+    .topbar-inner {
+      justify-content: center;
+    }
+    .brand-divider,
+    .brand-meta,
+    .footer-brand-divider {
+      display: none;
+    }
+    .footer-brand {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .eyebrow {
+      line-height: 1.45;
+      padding: 8px 16px;
+    }
+    .eyebrow-bar {
+      display: none;
+    }
+    .proof-strip {
+      grid-template-columns: 1fr;
+    }
+    .proof-item {
+      border-right: none;
+      border-bottom: 1px solid var(--line);
+    }
+    .proof-item:last-child {
+      border-bottom: none;
+    }
+    .metric-grid-2 {
+      grid-template-columns: 1fr;
+    }
+    .hero-cta-row .btn {
+      width: 100%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Bandeau institutionnel -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-dot">Édition Bancassurance Souveraine</span>
+      <span class="topbar-secondary">Présentation Exécutive &bull; Diffusion Maîtrisée</span>
+    </div>
+  </div>
+
+  <!-- Navigation sticky -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#haut" aria-label="HNC ENTERPRISE — Retour en haut de page">
+        <span class="hnc-logo">
+          <svg class="hnc-mark" viewBox="0 0 44 44" fill="none" aria-hidden="true"><defs><linearGradient id="hncHdrBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#071621"/><stop offset="62%" stop-color="#0C2636"/><stop offset="100%" stop-color="#004C3B"/></linearGradient><linearGradient id="hncHdrEdge" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38D6C7" stop-opacity="0.72"/><stop offset="100%" stop-color="#006A4E" stop-opacity="0.38"/></linearGradient><linearGradient id="hncHdrAcc" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#56E8D8"/><stop offset="55%" stop-color="#00A896"/><stop offset="100%" stop-color="#007A5E"/></linearGradient></defs><rect x="0.75" y="0.75" width="42.5" height="42.5" rx="10.5" fill="url(#hncHdrBg)" stroke="url(#hncHdrEdge)" stroke-width="1.2"/><path d="M 35 13.8 V 11 C 35 9.07 33.43 7.5 31.5 7.5 H 12.5 C 9.74 7.5 7.5 9.74 7.5 12.5 V 31.5 C 7.5 34.26 9.74 36.5 12.5 36.5 H 31.5 C 33.43 36.5 35 34.93 35 33 V 30.2" stroke="url(#hncHdrAcc)" stroke-width="2" stroke-linecap="round"/><circle cx="35" cy="22" r="1.85" fill="#56E8D8"/><rect x="13.2" y="13" width="3.9" height="18" rx="1.1" fill="#FFFFFF"/><rect x="26.5" y="13" width="3.9" height="18" rx="1.1" fill="#FFFFFF"/><path d="M 17.1 20.1 H 26.5 V 23.9 H 17.1 Z" fill="url(#hncHdrAcc)"/><path d="M 17.1 13.4 L 26.5 24.4 V 28.4 L 17.1 17.4 Z" fill="#56E8D8" fill-opacity="0.34"/></svg>
+          <span class="hnc-wordmark">
+            <span class="hnc-name">HNC</span>
+            <span class="hnc-sub">ENTERPRISE</span>
+          </span>
+        </span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-meta">
+          <span class="brand-title">Plateforme d'Instruction Sinistres</span>
+          <span class="brand-sub">Aide à la décision &amp; Gouvernance</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <ul class="nav-links">
+          <li><a href="#apercu">Aperçu produit</a></li>
+          <li><a href="#capacites">Capacités</a></li>
+          <li><a href="#souverainete">Souveraineté</a></li>
+          <li><a href="#directions">Vos directions</a></li>
+          <li><a href="#deploiement">Déploiement</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary" data-open-demo>Demander une démo privée</button>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Ouvrir le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="container">
+        <ul>
+          <li><a href="#apercu" data-close-drawer>Aperçu produit</a></li>
+          <li><a href="#capacites" data-close-drawer>Capacités</a></li>
+          <li><a href="#souverainete" data-close-drawer>Souveraineté</a></li>
+          <li><a href="#directions" data-close-drawer>Vos directions</a></li>
+          <li><a href="#deploiement" data-close-drawer>Déploiement</a></li>
+        </ul>
+        <button type="button" class="btn btn-primary" style="width:100%;" data-open-demo>Demander une démo privée</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="haut">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-bar" aria-hidden="true"></span>Assurance Affinitaire, Moyens de Paiement &amp; IARD</div>
+          <h1>Instruisez chaque sinistre avec la <em>rigueur du contrat</em> et la maîtrise de l'humain.</h1>
+          <p class="hero-lead">
+            Une plateforme souveraine d'aide à l'instruction, de vérification documentaire et de gouvernance financière conçue pour les exigences de la bancassurance. Déployée intégralement dans votre périmètre, elle accélère la décision sans jamais s'y substituer.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" data-open-demo>Planifier une démonstration privée</button>
+            <a href="#apercu" class="btn btn-secondary">Explorer l'aperçu interactif</a>
+          </div>
+        </div>
+
+        <div class="proof-strip" role="region" aria-label="Engagements clés de la plateforme">
+          <div class="proof-item">
+            <div class="proof-value"><span class="proof-accent" aria-hidden="true"></span>100 %</div>
+            <div class="proof-label">Périmètre souverain</div>
+            <div class="proof-desc">Aucune donnée sociétaire transmise hors de votre infrastructure dédiée.</div>
+          </div>
+          <div class="proof-item">
+            <div class="proof-value"><span class="proof-accent" aria-hidden="true"></span>&lt; 10 s</div>
+            <div class="proof-label">Dossier pré-qualifié</div>
+            <div class="proof-desc">Synthèse factuelle sourcée et contrôle de complétude disponibles dès ouverture.</div>
+          </div>
+          <div class="proof-item">
+            <div class="proof-value"><span class="proof-accent" aria-hidden="true"></span>4 Yeux</div>
+            <div class="proof-label">Supervision humaine</div>
+            <div class="proof-desc">Séparation stricte des rôles et double contrôle natif sur les actes sensibles.</div>
+          </div>
+          <div class="proof-item">
+            <div class="proof-value"><span class="proof-accent" aria-hidden="true"></span>Audit</div>
+            <div class="proof-label">Conformité native</div>
+            <div class="proof-desc">Conçue pour les exigences ACPR, DORA, RGPD et Règlement Européen sur l'IA.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APERCU PRODUIT INTERACTIF -->
+    <section class="band" id="apercu">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <span class="section-kicker">Aperçu du Poste Gestionnaire</span>
+          <h2 class="section-title">La clarté décisionnelle dès l'ouverture du dossier</h2>
+          <p class="section-sub">
+            Parcourez les trois temps clés d'une instruction assistée. Chaque écran présente des données illustratives anonymisées et illustre l'expérience de vos équipes, dans le strict respect de la décision humaine.
+          </p>
+        </div>
+
+        <div class="showcase-shell">
+          <div class="showcase-chrome">
+            <div class="chrome-left">
+              <span class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="chrome-title">Poste d'Instruction &amp; d'Arbitrage &mdash; Vue Dossier Illustrative</span>
+            </div>
+            <span class="chrome-badge">Dossier SIN-2026-0418 &bull; Supervision Humaine Active</span>
+          </div>
+
+          <div class="showcase-tabs" role="tablist" aria-label="Étapes de l'aperçu produit">
+            <button type="button" class="showcase-tab" role="tab" id="tab-doc" aria-selected="true" aria-controls="panel-doc">
+              <span class="tab-step">01 / PRÉ-ANALYSE</span>
+              <span class="tab-name">Complétude &amp; Cohérence</span>
+              <span class="tab-hint">Pièces classées et signaux d'attention</span>
+            </button>
+            <button type="button" class="showcase-tab" role="tab" id="tab-arb" aria-selected="false" aria-controls="panel-arb">
+              <span class="tab-step">02 / ARBITRAGE</span>
+              <span class="tab-name">Contrat &amp; Visa Humain</span>
+              <span class="tab-hint">Clauses citées et respect des délégations</span>
+            </button>
+            <button type="button" class="showcase-tab" role="tab" id="tab-gov" aria-selected="false" aria-controls="panel-gov">
+              <span class="tab-step">03 / PILOTAGE</span>
+              <span class="tab-name">Capacité &amp; Traçabilité</span>
+              <span class="tab-hint">SLA plateau et journal scellé</span>
+            </button>
+          </div>
+
+          <div class="showcase-body">
+            <!-- PANEL 1 -->
+            <div class="showcase-panel active" role="tabpanel" id="panel-doc" aria-labelledby="tab-doc">
+              <div class="ui-card">
+                <div class="ui-card-head">
+                  <h3 class="ui-card-title">Inventaire des justificatifs reçus</h3>
+                  <span class="pill pill-ok">Dossier complet</span>
+                </div>
+                <div class="stepper-4" aria-label="Progression du dossier">
+                  <div class="step-box done"><span class="step-num">01</span><span class="step-lbl">Pièces contrôlées</span></div>
+                  <div class="step-box done"><span class="step-num">02</span><span class="step-lbl">Adhésion vérifiée</span></div>
+                  <div class="step-box current"><span class="step-num">03</span><span class="step-lbl">Revue contrat</span></div>
+                  <div class="step-box"><span class="step-num">04</span><span class="step-lbl">Visa &amp; règlement</span></div>
+                </div>
+                <ul class="check-list">
+                  <li class="check-row">
+                    <div>
+                      <span class="check-row-label">Déclaration circonstanciée de l'assuré</span>
+                      <span class="check-row-meta">Délai de déclaration conforme aux conditions contractuelles</span>
+                    </div>
+                    <span class="pill pill-ok">Conforme</span>
+                  </li>
+                  <li class="check-row">
+                    <div>
+                      <span class="check-row-label">Justificatif de prestation &amp; facture acquittée</span>
+                      <span class="check-row-meta">Identité, dates et montant concordants avec la déclaration</span>
+                    </div>
+                    <span class="pill pill-ok">Concordant</span>
+                  </li>
+                  <li class="check-row">
+                    <div>
+                      <span class="check-row-label">Preuve de règlement par moyen de paiement couvert</span>
+                      <span class="check-row-meta">Adhésion active et cotisations à jour confirmées</span>
+                    </div>
+                    <span class="pill pill-ok">Vérifié</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="ui-card-soft">
+                <div class="ui-card-head">
+                  <h3 class="ui-card-title">Points d'attention pour le gestionnaire</h3>
+                  <span class="mono-ref">Contrôle croisé</span>
+                </div>
+                <div class="check-list">
+                  <div class="check-row" style="background:#FFFFFF;">
+                    <div>
+                      <span class="check-row-label">Cohérence inter-pièces</span>
+                      <span class="check-row-meta">Aucune contradiction relevée entre les pièces justificatives</span>
+                    </div>
+                    <span class="pill pill-ok">Validé</span>
+                  </div>
+                  <div class="check-row" style="background:#FFFFFF;">
+                    <div>
+                      <span class="check-row-label">Vigilance documentaire</span>
+                      <span class="check-row-meta">Vérification d'intégrité effectuée avant mise à disposition</span>
+                    </div>
+                    <span class="pill pill-info">RAS</span>
+                  </div>
+                  <div class="check-row" style="background:#FFFFFF;">
+                    <div>
+                      <span class="check-row-label">Cumul de garanties sur l'exercice</span>
+                      <span class="check-row-meta">Plafond annuel disponible vérifié sur l'historique dossier</span>
+                    </div>
+                    <span class="pill pill-ok">Disponible</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PANEL 2 -->
+            <div class="showcase-panel" role="tabpanel" id="panel-arb" aria-labelledby="tab-arb">
+              <div class="ui-card">
+                <div class="ui-card-head">
+                  <h3 class="ui-card-title">Synthèse contractuelle opposable</h3>
+                  <span class="pill pill-info">Proposition à viser</span>
+                </div>
+                <div class="clause-box">
+                  <span class="clause-ref">NOTICE CONTRACTUELLE &bull; GARANTIE DOMMAGES &amp; FRANCHISE</span>
+                  Garantie acquise sous réserve de justification de l'événement couvert, du règlement par le moyen de paiement assuré et du respect du plafond contractuel en vigueur.
+                </div>
+                <div class="metric-grid-2">
+                  <div class="mini-kpi">
+                    <span class="mini-kpi-lbl">Préjudice justifié</span>
+                    <span class="mini-kpi-val">950,00 &euro;</span>
+                  </div>
+                  <div class="mini-kpi selected">
+                    <span class="mini-kpi-lbl">Proposition nette de franchise</span>
+                    <span class="mini-kpi-val" style="color:var(--emerald);">950,00 &euro;</span>
+                  </div>
+                </div>
+                <div class="visa-bar">
+                  <span>Statut : <strong>En attente de visa humain</strong> (délégation vérifiée)</span>
+                  <span class="mono-ref" style="color:rgba(255,255,255,0.78);">Courrier motivé prêt</span>
+                </div>
+              </div>
+
+              <div class="ui-card-soft">
+                <div class="ui-card-head">
+                  <h3 class="ui-card-title">Garde-fous de gouvernance</h3>
+                  <span class="pill pill-warn">Règle 4 Yeux</span>
+                </div>
+                <ul class="check-list">
+                  <li class="check-row" style="background:#FFFFFF;">
+                    <div>
+                      <span class="check-row-label">Contrôle des plafonds de délégation</span>
+                      <span class="check-row-meta">Escalade automatique vers un responsable au-delà du seuil N1</span>
+                    </div>
+                    <span class="pill pill-ok">Actif</span>
+                  </li>
+                  <li class="check-row" style="background:#FFFFFF;">
+                    <div>
+                      <span class="check-row-label">Validation bénéficiaire séparée</span>
+                      <span class="check-row-meta">Saisie et confirmation des coordonnées bancaires par deux personnes distinctes</span>
+                    </div>
+                    <span class="pill pill-ok">Protégé</span>
+                  </li>
+                  <li class="check-row" style="background:#FFFFFF;">
+                    <div>
+                      <span class="check-row-label">Courrier assuré traçable</span>
+                      <span class="check-row-meta">Motivation contractuelle et voies de recours intégrées avant envoi</span>
+                    </div>
+                    <span class="pill pill-info">Éditable</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- PANEL 3 -->
+            <div class="showcase-panel" role="tabpanel" id="panel-gov" aria-labelledby="tab-gov">
+              <div class="ui-card">
+                <div class="ui-card-head">
+                  <h3 class="ui-card-title">Pilotage de la charge &amp; des délais</h3>
+                  <span class="pill pill-ok">SLA maîtrisé</span>
+                </div>
+                <div style="display:grid; gap:14px;">
+                  <div>
+                    <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600;">
+                      <span>Dossiers simples pré-qualifiés</span>
+                      <span class="mono-ref">Respect SLA : 98 %</span>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill" style="width:94%;"></div></div>
+                  </div>
+                  <div>
+                    <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600;">
+                      <span>Dossiers complexes orientés référents</span>
+                      <span class="mono-ref">Équilibrage charge : Optimal</span>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill" style="width:78%; background:var(--teal);"></div></div>
+                  </div>
+                  <div>
+                    <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600;">
+                      <span>Dossiers en attente de justificatif assuré</span>
+                      <span class="mono-ref">Relances cadencées</span>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill" style="width:42%; background:var(--info);"></div></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ui-card-soft">
+                <div class="ui-card-head">
+                  <h3 class="ui-card-title">Journal d'audit horodaté</h3>
+                  <span class="pill pill-ok">Intégrité scellée</span>
+                </div>
+                <div class="audit-feed">
+                  <div class="audit-line">
+                    <span class="audit-time">09:14:02</span>
+                    <span>Réception du pli et rattachement automatique au dossier.</span>
+                  </div>
+                  <div class="audit-line">
+                    <span class="audit-time">09:14:09</span>
+                    <span>Pré-analyse contractuelle sourcée mise à disposition du gestionnaire.</span>
+                  </div>
+                  <div class="audit-line">
+                    <span class="audit-time">09:17:41</span>
+                    <span>Visa humain enregistré et transmission sécurisée vers la gestion.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 PILIERS METIER -->
+    <section class="band band-alt" id="capacites">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Capacités Clés</span>
+          <h2 class="section-title">Conçue pour la précision opérationnelle des équipes sinistres</h2>
+          <p class="section-sub">
+            De la réception de la déclaration jusqu'au règlement comptable, la plateforme structure chaque étape sans alourdir le geste métier.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-index">01</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </span>
+            </div>
+            <h3>Pré-analyse documentaire instantanée</h3>
+            <p>
+              Les déclarations et pièces justificatives hétérogènes sont automatiquement rattachées, classifiées et synthétisées pour offrir au gestionnaire une lecture claire dès l'ouverture.
+            </p>
+            <ul class="pillar-points">
+              <li>Identification immédiate des pièces obligatoires et manquantes</li>
+              <li>Traçabilité directe vers la page exacte du document source</li>
+              <li>Rattachement fluide des pièces complémentaires reçues en cours d'étude</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-index">02</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+              </span>
+            </div>
+            <h3>Maîtrise contractuelle &amp; anti-coulage</h3>
+            <p>
+              Chaque dossier est confronté aux garanties, plafonds, franchises, délais et exclusions contractuelles applicables afin de fiabiliser le chiffrage et d'éviter les décaissements indus.
+            </p>
+            <ul class="pillar-points">
+              <li>Motivation systématique appuyée sur les articles de la notice</li>
+              <li>Détection précoce des incohérences, doublons et signaux de vigilance</li>
+              <li>Évolution gouvernée des barèmes sans intervention technique lourde</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-index">03</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+            </div>
+            <h3>Gouvernance financière &amp; supervision humaine</h3>
+            <p>
+              La décision appartient exclusivement aux collaborateurs habilités. La plateforme fait respecter automatiquement les délégations financières, les circuits d'escalade et la séparation des tâches.
+            </p>
+            <ul class="pillar-points">
+              <li>Blocage automatique au-delà des plafonds individuels et escalade N2</li>
+              <li>Double validation 4 yeux sur les actes sensibles et coordonnées de règlement</li>
+              <li>Espaces dédiés par métier : gestion, supervision, fraude, pilotage et audit</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-index">04</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </span>
+            </div>
+            <h3>Pilotage capacitaire &amp; qualité de service</h3>
+            <p>
+              Les responsables disposent d'indicateurs consolidés pour lisser la charge des plateaux, prioriser les urgences et suivre en continu la qualité des décisions rendues.
+            </p>
+            <ul class="pillar-points">
+              <li>Affectation adaptée à la complexité des dossiers et à la disponibilité d'équipe</li>
+              <li>Suivi des relances, des réclamations et des engagements de délais</li>
+              <li>Tableaux de bord exécutifs exportables pour vos comités de pilotage</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOUVERAINETE & CONFORMITE (BANDE ENCRE MARINE) -->
+    <section class="band band-dark" id="souverainete">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Architecture de Confiance</span>
+          <h2 class="section-title">Souveraine par conception. Audit-ready par défaut.</h2>
+          <p class="section-sub">
+            Pensée dès l'origine pour les environnements bancaires et assurantiels réglementés, la plateforme garantit une maîtrise totale de vos données et de votre chaîne décisionnelle.
+          </p>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-card">
+            <span class="trust-tag">SOUVERAINETÉ &amp; CONFIDENTIALITÉ</span>
+            <h3>Zéro fuite de données hors de votre périmètre</h3>
+            <p>
+              L'intégralité des traitements s'exécute au sein de votre infrastructure dédiée (sur site ou cloud privé interne). Vos données clients ne transitent par aucun service public externe et ne servent jamais à entraîner des modèles tiers.
+            </p>
+          </div>
+          <div class="trust-card">
+            <span class="trust-tag">CONTRÔLE INTERNE &amp; SÉPARATION DES TÂCHES</span>
+            <h3>Moindre privilège et double contrôle natifs</h3>
+            <p>
+              Les profils techniques, les gestionnaires, les enquêteurs fraude, les superviseurs et les auditeurs évoluent dans des périmètres strictement cloisonnés, garantissant l'impossibilité de cumuler des pouvoirs incompatibles.
+            </p>
+          </div>
+          <div class="trust-card">
+            <span class="trust-tag">TRAÇABILITÉ &amp; RÉSILIENCE</span>
+            <h3>Piste d'audit immuable et continuité d'activité</h3>
+            <p>
+              Chaque action utilisateur, modification de référentiel ou décision financière est horodatée, scellée cryptographiquement et exportable vers vos dispositifs de contrôle permanent et de supervision.
+            </p>
+          </div>
+          <div class="trust-card">
+            <span class="trust-tag">INTÉGRATION SI NON INTRUSIVE</span>
+            <h3>Compatible avec votre écosystème existant</h3>
+            <p>
+              La plateforme s'intègre à votre annuaire d'entreprise (SSO), vos canaux documentaires entrants, votre cœur de gestion sinistres et votre chaîne comptable sans remettre en cause vos processus de règlement établis.
+            </p>
+          </div>
+        </div>
+
+        <div class="compliance-ribbon">
+          <span class="compliance-ribbon-title">Alignement natif avec les cadres réglementaires du secteur bancassurance</span>
+          <div class="compliance-badges">
+            <span class="compliance-badge">ACPR</span>
+            <span class="compliance-badge">DORA (UE 2022/2554)</span>
+            <span class="compliance-badge">RGPD &amp; Art. 22</span>
+            <span class="compliance-badge">EU AI Act (Art. 14 &amp; 50)</span>
+            <span class="compliance-badge">Archivage légal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAR DIRECTION (INTERACTIF) -->
+    <section class="band" id="directions">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Valeur par Direction</span>
+          <h2 class="section-title">Un levier concret pour chaque décideur</h2>
+          <p class="section-sub">
+            Sélectionnez votre direction pour visualiser les bénéfices opérationnels, financiers et réglementaires attendus.
+          </p>
+        </div>
+
+        <div class="persona-tabs" role="tablist" aria-label="Bénéfices par direction">
+          <button type="button" class="persona-btn" role="tab" id="ptab-dg" aria-selected="true" aria-controls="ppanel-dg">Direction Générale</button>
+          <button type="button" class="persona-btn" role="tab" id="ptab-sin" aria-selected="false" aria-controls="ppanel-sin">Direction des Sinistres</button>
+          <button type="button" class="persona-btn" role="tab" id="ptab-conf" aria-selected="false" aria-controls="ppanel-conf">Conformité &amp; Risques</button>
+          <button type="button" class="persona-btn" role="tab" id="ptab-dsi" aria-selected="false" aria-controls="ppanel-dsi">Direction SI</button>
+        </div>
+
+        <div class="persona-stage">
+          <div class="persona-panel active" role="tabpanel" id="ppanel-dg" aria-labelledby="ptab-dg">
+            <div>
+              <h3>Accélérer la performance sans exposer le bilan ni la réputation</h3>
+              <p>
+                Transformez un centre de coût documentaire en avantage compétitif durable : délais d'indemnisation maîtrisés, rigueur contractuelle homogène et souveraineté technologique totale.
+              </p>
+              <button type="button" class="btn btn-primary" data-open-demo>Demander une présentation COMEX</button>
+            </div>
+            <div class="persona-outcomes">
+              <div class="outcome-box">
+                <strong>Maîtrise du coût de gestion</strong>
+                <span>Réduction significative du temps consacré aux tâches répétitives de tri, lecture et préparation de courriers.</span>
+              </div>
+              <div class="outcome-box">
+                <strong>Protection du ratio sinistres</strong>
+                <span>Application systématique des garanties, plafonds, franchises et exclusions sur 100 % du flux.</span>
+              </div>
+              <div class="outcome-box">
+                <strong>Indépendance stratégique</strong>
+                <span>Solution déployée dans votre périmètre, sans dépendance à un fournisseur cloud étranger.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="persona-panel" role="tabpanel" id="ppanel-sin" aria-labelledby="ptab-sin">
+            <div>
+              <h3>Redonner du temps d'expertise et d'accompagnement aux gestionnaires</h3>
+              <p>
+                Les équipes ne perdent plus de temps à recouper manuellement des pièces éparses : elles disposent d'un poste ergonomique unifié pour arbitrer plus vite et mieux répondre aux assurés.
+              </p>
+              <button type="button" class="btn btn-primary" data-open-demo>Tester sur un jeu de dossiers</button>
+            </div>
+            <div class="persona-outcomes">
+              <div class="outcome-box">
+                <strong>Confort visuel et rapidité d'exécution</strong>
+                <span>Parcours d'instruction guidé en 4 étapes, visionneuse intégrée et synthèses prêtes à l'emploi.</span>
+              </div>
+              <div class="outcome-box">
+                <strong>Homogénéité des décisions</strong>
+                <span>Référentiel contractuel partagé et courriers motivés conformes aux standards qualité.</span>
+              </div>
+              <div class="outcome-box">
+                <strong>Pilotage fin de l'activité</strong>
+                <span>Visibilité immédiate sur les stocks, les pièces attendues, les escalades N2 et la charge d'équipe.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="persona-panel" role="tabpanel" id="ppanel-conf" aria-labelledby="ptab-conf">
+            <div>
+              <h3>Une conformité prouvable à chaque instant en cas de contrôle</h3>
+              <p>
+                La gouvernance n'est pas ajoutée a posteriori : elle est inscrite dans le fonctionnement même de la plateforme, de la séparation des profils jusqu'à la conservation des preuves.
+              </p>
+              <button type="button" class="btn btn-primary" data-open-demo>Recevoir le dossier conformité (NDA)</button>
+            </div>
+            <div class="persona-outcomes">
+              <div class="outcome-box">
+                <strong>Supervision humaine démontrable</strong>
+                <span>Aucune décision exécutoire sans validation humaine tracée, conformément au RGPD et à l'AI Act.</span>
+              </div>
+              <div class="outcome-box">
+                <strong>Ségrégation des tâches native</strong>
+                <span>Cloisonnement strict entre administration, instruction, fraude, validation financière et audit.</span>
+              </div>
+              <div class="outcome-box">
+                <strong>Accès auditeur dédié en lecture seule</strong>
+                <span>Consultation directe des dossiers, des référentiels et des journaux scellés, avec exports certifiés.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="persona-panel" role="tabpanel" id="ppanel-dsi" aria-labelledby="ptab-dsi">
+            <div>
+              <h3>Une intégration industrialisable respectant vos standards sécurité</h3>
+              <p>
+                Pensée pour s'intégrer proprement dans un SI bancassurance exigeant : isolation réseau, authentification d'entreprise, échanges sécurisés et exploitabilité complète.
+              </p>
+              <button type="button" class="btn btn-primary" data-open-demo>Organiser un atelier d'architecture (NDA)</button>
+            </div>
+            <div class="persona-outcomes">
+              <div class="outcome-box">
+                <strong>Déploiement souverain &amp; cloisonné</strong>
+                <span>Fonctionnement en environnement isolé sans flux sortant non maîtrisé, compatible haute disponibilité.</span>
+              </div>
+              <div class="outcome-box">
+                <strong>Raccordement standardisé</strong>
+                <span>Interfaces modernes et sécurisées avec votre annuaire SSO, votre GED, vos outils métier et votre supervision.</span>
+              </div>
+              <div class="outcome-box">
+                <strong>Exploitabilité industrielle</strong>
+                <span>Sondes de supervision, ordonnancement batch, chiffrement des données sensibles et gestion des secrets externalisée.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPLOIEMENT EN 3 ETAPES -->
+    <section class="band band-alt" id="deploiement">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <span class="section-kicker">Trajectoire de Mise en Œuvre</span>
+          <h2 class="section-title">Un déploiement progressif, maîtrisé et mesurable</h2>
+          <p class="section-sub">
+            Une démarche pragmatique qui sécurise la valeur métier dès les premières semaines avant l'industrialisation complète.
+          </p>
+        </div>
+
+        <div class="stages-grid">
+          <div class="stage-card">
+            <span class="stage-num">ÉTAPE 01</span>
+            <h3>Cadrage &amp; Pilote Métier</h3>
+            <p>
+              Définition d'un périmètre prioritaire, paramétrage de vos règles contractuelles et évaluation en conditions réelles auprès d'une équipe pilote avec mesure précise des gains.
+            </p>
+          </div>
+          <div class="stage-card">
+            <span class="stage-num">ÉTAPE 02</span>
+            <h3>Intégration SI &amp; Homologation</h3>
+            <p>
+              Raccordement sécurisé à votre annuaire d'entreprise, vos flux documentaires et votre cœur de gestion, accompagné des validations sécurité, conformité et continuité d'activité.
+            </p>
+          </div>
+          <div class="stage-card">
+            <span class="stage-num">ÉTAPE 03</span>
+            <h3>Généralisation &amp; Autonomie</h3>
+            <p>
+              Extension progressive à vos autres gammes et équipes, autonomie métier sur le pilotage des référentiels et suivi continu de la qualité de service.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="band">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-copy">
+            <h2>Évaluez la plateforme sur vos propres cas métier, sous confidentialité.</h2>
+            <p>
+              Les démonstrations en direct ainsi que la documentation d'architecture détaillée sont présentées exclusivement lors de sessions privées encadrées par un accord de confidentialité (NDA).
+            </p>
+          </div>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-white" data-open-demo>Planifier une session privée</button>
+            <a href="#apercu" class="btn btn-ghost-dark">Revoir l'aperçu produit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="hnc-logo hnc-logo-dark" aria-label="HNC ENTERPRISE">
+            <svg class="hnc-mark" viewBox="0 0 44 44" fill="none" aria-hidden="true"><defs><linearGradient id="hncFtrBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0B2233"/><stop offset="62%" stop-color="#103246"/><stop offset="100%" stop-color="#005E49"/></linearGradient><linearGradient id="hncFtrEdge" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38D6C7" stop-opacity="0.85"/><stop offset="100%" stop-color="#006A4E" stop-opacity="0.38"/></linearGradient><linearGradient id="hncFtrAcc" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#56E8D8"/><stop offset="55%" stop-color="#00A896"/><stop offset="100%" stop-color="#007A5E"/></linearGradient></defs><rect x="0.75" y="0.75" width="42.5" height="42.5" rx="10.5" fill="url(#hncFtrBg)" stroke="url(#hncFtrEdge)" stroke-width="1.2"/><path d="M 35 13.8 V 11 C 35 9.07 33.43 7.5 31.5 7.5 H 12.5 C 9.74 7.5 7.5 9.74 7.5 12.5 V 31.5 C 7.5 34.26 9.74 36.5 12.5 36.5 H 31.5 C 33.43 36.5 35 34.93 35 33 V 30.2" stroke="url(#hncFtrAcc)" stroke-width="2" stroke-linecap="round"/><circle cx="35" cy="22" r="1.85" fill="#56E8D8"/><rect x="13.2" y="13" width="3.9" height="18" rx="1.1" fill="#FFFFFF"/><rect x="26.5" y="13" width="3.9" height="18" rx="1.1" fill="#FFFFFF"/><path d="M 17.1 20.1 H 26.5 V 23.9 H 17.1 Z" fill="url(#hncFtrAcc)"/><path d="M 17.1 13.4 L 26.5 24.4 V 28.4 L 17.1 17.4 Z" fill="#56E8D8" fill-opacity="0.34"/></svg>
+            <span class="hnc-wordmark">
+              <span class="hnc-name">HNC</span>
+              <span class="hnc-sub">ENTERPRISE</span>
+            </span>
+          </span>
+          <span class="footer-brand-divider" aria-hidden="true"></span>
+          <div>
+            <div style="color:#FFFFFF; font-weight:700; font-size:14px;">Plateforme Souveraine d'Instruction &amp; d'Arbitrage Sinistres</div>
+            <div style="font-size:12.5px; color:rgba(226,236,242,0.68);">Édition Bancassurance &bull; Supervision Humaine &amp; Gouvernance</div>
+          </div>
+        </div>
+        <div style="font-size:12.5px; color:rgba(226,236,242,0.72);">
+          Vitrine exécutive autonome &mdash; Aucun secret de fabrication divulgué
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 &mdash; HNC ENTERPRISE &bull; Conception &amp; Architecture : Hassan CHARIFI. Tous droits réservés.</span>
+        <span>Document de présentation non contractuel &bull; Détails techniques communiqués exclusivement sous NDA.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALE DEMO PRIVEE -->
+  <div class="modal-backdrop" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 id="demoModalTitle">Demander une démonstration privée</h3>
+          <p>Session confidentielle (NDA) adaptée à votre périmètre sinistres.</p>
+        </div>
+        <button type="button" class="modal-close" id="closeDemoModal" aria-label="Fermer la fenêtre">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="demoForm">
+          <div class="field">
+            <label for="fName">Nom et fonction</label>
+            <input id="fName" name="name" type="text" required placeholder="Ex. Claire Garnier — Direction des Sinistres">
+          </div>
+          <div class="field">
+            <label for="fOrg">Entité / Direction</label>
+            <select id="fOrg" name="direction">
+              <option value="Direction Générale">Direction Générale / COMEX</option>
+              <option value="Direction des Sinistres">Direction des Sinistres &amp; Indemnisation</option>
+              <option value="Conformité, Risques &amp; Audit">Conformité, Risques &amp; Contrôle Interne</option>
+              <option value="Direction des Systèmes d'Information">Direction des Systèmes d'Information</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fScope">Périmètre prioritaire souhaité</label>
+            <textarea id="fScope" name="scope" rows="3" placeholder="Ex. Sinistres moyens de paiement, assurances affinitaires, pilotage capacitaire..."></textarea>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="submit" class="btn btn-primary" style="flex:1;">Préparer la demande confidentielle</button>
+            <button type="button" class="btn btn-secondary" id="cancelDemoModal">Annuler</button>
+          </div>
+        </form>
+
+        <div class="brief-result" id="briefResult" role="status" aria-live="polite">
+          <strong>Demande prête à être transmise :</strong>
+          <pre id="briefText"></pre>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary" id="copyBriefBtn">Copier le récapitulatif</button>
+            <a class="btn btn-secondary" id="mailtoBriefLink" href="#">Ouvrir dans la messagerie</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function () {
+  // 1. Mobile navigation drawer
+  var mobileBtn = document.getElementById("mobileMenuBtn");
+  var mobileDrawer = document.getElementById("mobileDrawer");
+  if (mobileBtn && mobileDrawer) {
+    mobileBtn.addEventListener("click", function () {
+      var isOpen = mobileDrawer.classList.toggle("open");
+      mobileBtn.setAttribute("aria-expanded", String(isOpen));
+    });
+    document.querySelectorAll("[data-close-drawer]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        mobileDrawer.classList.remove("open");
+        mobileBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+
+  // 2. Accessible tablists (Product showcase + Executive personas)
+  function bindTablist(tabSelector, panelSelector) {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll(tabSelector));
+    var panels = Array.prototype.slice.call(document.querySelectorAll(panelSelector));
+    function activate(targetTab) {
+      var panelId = targetTab.getAttribute("aria-controls");
+      tabs.forEach(function (t) {
+        var sel = t === targetTab;
+        t.setAttribute("aria-selected", String(sel));
+        t.setAttribute("tabindex", sel ? "0" : "-1");
+      });
+      panels.forEach(function (p) {
+        p.classList.toggle("active", p.id === panelId);
+      });
+    }
+    tabs.forEach(function (tab, idx) {
+      tab.setAttribute("tabindex", tab.getAttribute("aria-selected") === "true" ? "0" : "-1");
+      tab.addEventListener("click", function () { activate(tab); });
+      tab.addEventListener("keydown", function (ev) {
+        if (ev.key === "ArrowRight" || ev.key === "ArrowLeft") {
+          ev.preventDefault();
+          var nextIdx = (idx + (ev.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+          tabs[nextIdx].focus();
+          activate(tabs[nextIdx]);
+        }
+      });
+    });
+  }
+
+  bindTablist(".showcase-tab", ".showcase-panel");
+  bindTablist(".persona-btn", ".persona-panel");
+
+  // 3. Private demo modal (NDA)
+  var modal = document.getElementById("demoModal");
+  var closeBtn = document.getElementById("closeDemoModal");
+  var cancelBtn = document.getElementById("cancelDemoModal");
+  var form = document.getElementById("demoForm");
+  var briefResult = document.getElementById("briefResult");
+  var briefText = document.getElementById("briefText");
+  var copyBtn = document.getElementById("copyBriefBtn");
+  var mailtoLink = document.getElementById("mailtoBriefLink");
+  var lastFocused = null;
+
+  function openModal() {
+    lastFocused = document.activeElement;
+    if (mobileDrawer) {
+      mobileDrawer.classList.remove("open");
+      if (mobileBtn) mobileBtn.setAttribute("aria-expanded", "false");
+    }
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    var firstInput = document.getElementById("fName");
+    if (firstInput) firstInput.focus();
+  }
+
+  function closeModal() {
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+    if (lastFocused && typeof lastFocused.focus === "function") {
+      lastFocused.focus();
+    }
+  }
+
+  document.querySelectorAll("[data-open-demo]").forEach(function (btn) {
+    btn.addEventListener("click", openModal);
+  });
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
+  if (cancelBtn) cancelBtn.addEventListener("click", closeModal);
+  if (modal) {
+    modal.addEventListener("click", function (ev) {
+      if (ev.target === modal) closeModal();
+    });
+  }
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && modal && modal.classList.contains("open")) {
+      closeModal();
+    }
+  });
+
+  if (form) {
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var name = (document.getElementById("fName").value || "").trim();
+      var dir = (document.getElementById("fOrg").value || "").trim();
+      var scope = (document.getElementById("fScope").value || "Présentation exécutive générale").trim();
+      var summary = [
+        "Objet : Demande de démonstration privée (NDA) — HNC ENTERPRISE | Plateforme Sinistres",
+        "Contact : " + name,
+        "Direction : " + dir,
+        "Périmètre souhaité : " + scope
+      ].join("\n");
+      briefText.textContent = summary;
+      briefResult.classList.add("visible");
+      mailtoLink.href =
+        "mailto:?subject=" +
+        encodeURIComponent("Demande de démonstration privée (NDA) — HNC ENTERPRISE | Plateforme Sinistres") +
+        "&body=" +
+        encodeURIComponent(summary);
+    });
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      if (navigator.clipboard && briefText.textContent) {
+        navigator.clipboard.writeText(briefText.textContent).then(function () {
+          copyBtn.textContent = "Récapitulatif copié";
+          setTimeout(function () { copyBtn.textContent = "Copier le récapitulatif"; }, 2200);
+        });
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
