@@ -3,13 +3,109 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="HNC ENTERPRISE — Plateforme souveraine d'aide à l'instruction, d'arbitrage contractuel et de gouvernance des sinistres — Édition Bancassurance.">
+<meta name="description" content="HNC ENTERPRISE — Plateforme souveraine On-Premise &amp; Air-Gapped d'instruction documentaire, d'arbitrage contractuel et de gouvernance des sinistres (DORA, ACPR, RGPD, EU AI Act) — Édition Bancassurance.">
+<link rel="canonical" href="https://charifihassan-coder.github.io/hnc-claims-platform/">
+<link rel="alternate" type="text/plain" title="HNC ENTERPRISE — Contexte LLMs (llms.txt)" href="https://charifihassan-coder.github.io/hnc-claims-platform/llms.txt">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="HNC ENTERPRISE — Plateforme Souveraine d'Instruction &amp; d'Arbitrage Sinistres">
-<meta property="og:description" content="Instruction documentaire, maîtrise contractuelle et gouvernance financière 4-Yeux conçues pour la bancassurance. Déploiement 100 % souverain.">
+<meta property="og:description" content="Instruction documentaire, maîtrise contractuelle et gouvernance financière 4-Yeux conçues pour la bancassurance. Déploiement 100 % souverain Air-Gapped.">
 <meta property="og:url" content="https://charifihassan-coder.github.io/hnc-claims-platform/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2044%2044%22%3E%3Crect%20width%3D%2244%22%20height%3D%2244%22%20rx%3D%2211%22%20fill%3D%22%23071621%22/%3E%3Cpath%20d%3D%22M35%2013.8V11c0-1.93-1.57-3.5-3.5-3.5h-19C9.74%207.5%207.5%209.74%207.5%2012.5v19c0%202.76%202.24%205%205%205h19c1.93%200%203.5-1.57%203.5-3.5v-2.8%22%20fill%3D%22none%22%20stroke%3D%22%2300A896%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2222%22%20r%3D%222%22%20fill%3D%22%2356E8D8%22/%3E%3Crect%20x%3D%2213.2%22%20y%3D%2213%22%20width%3D%223.9%22%20height%3D%2218%22%20rx%3D%221.1%22%20fill%3D%22%23FFFFFF%22/%3E%3Crect%20x%3D%2226.5%22%20y%3D%2213%22%20width%3D%223.9%22%20height%3D%2218%22%20rx%3D%221.1%22%20fill%3D%22%23FFFFFF%22/%3E%3Crect%20x%3D%2217.1%22%20y%3D%2220.1%22%20width%3D%229.4%22%20height%3D%223.8%22%20fill%3D%22%2338D6C7%22/%3E%3C/svg%3E">
 <title>HNC ENTERPRISE — Plateforme Souveraine d'Instruction &amp; d'Arbitrage Sinistres</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://charifihassan-coder.github.io/hnc-claims-platform/#org",
+      "name": "HNC ENTERPRISE",
+      "url": "https://charifihassan-coder.github.io/hnc-claims-platform/",
+      "email": "charifi.hassan@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Hassan CHARIFI"
+      },
+      "areaServed": ["FR", "EU"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://charifihassan-coder.github.io/hnc-claims-platform/#software",
+      "name": "HNC ENTERPRISE — Plateforme d'Instruction & d'Arbitrage Sinistres",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Insurance Claims Processing & Regulatory Governance",
+      "operatingSystem": "Linux (Conteneur On-Premise & Air-Gapped)",
+      "inLanguage": "fr",
+      "publisher": {
+        "@id": "https://charifihassan-coder.github.io/hnc-claims-platform/#org"
+      },
+      "description": "Plateforme souveraine d'aide à l'instruction documentaire, de contrôle des clauses contractuelles et de gouvernance financière 4-Yeux pour la bancassurance, les mutuelles et les courtiers délégataires. Déploiement 100 % On-Premise sans flux Cloud tiers.",
+      "featureList": [
+        "Déploiement 100 % On-Premise et Air-Gapped en conteneurs sous 48 heures",
+        "Analyse documentaire multimodale locale avec citation exacte des pages de notice",
+        "Moteur mathématique 100 % déterministe pour montants, franchises, plafonds et SIRET",
+        "Séparation stricte des tâches (SoD) et double visa 4-Yeux avant export SEPA pain.001",
+        "Piste d'audit WORM horodatée et scellée HMAC-SHA256 pour audits ACPR, DORA et EU AI Act"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://charifihassan-coder.github.io/hnc-claims-platform/#faq-schema",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment HNC ENTERPRISE garantit-elle l'absence de fuite de données sous DORA et RGPD ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La plateforme s'exécute intégralement sur l'infrastructure interne de l'établissement (On-Premise ou environnement isolé Air-Gapped) avec des modèles locaux et aucune requête sortante vers un Cloud public tiers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment éviter les hallucinations de l'IA dans le calcul des indemnisations ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les modèles d'intelligence artificielle lisent les justificatifs et citent la notice contractuelle, mais ne calculent jamais aucun montant. Un moteur déterministe exact calcule 100 % des franchises, plafonds, vétustés et contrôles factures."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "La plateforme respecte-t-elle l'Article 22 du RGPD et l'Article 14 de l'EU AI Act ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Aucune décision exécutoire ni aucun paiement SEPA n'est déclenché automatiquement sans supervision et visa humain tracé selon les plafonds RBAC et la règle des 4-Yeux."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle est la séparation des rôles (SoD) prévue pour la gouvernance financière ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chaque profil est cloisonné avec des plafonds distincts (par exemple 1 000 EUR, 2 500 EUR, double visa superviseur à 25 000 EUR avant export SEPA pain.001), tandis que les rôles Fraude, Administration et Audit restent techniquement bloqués à 0,00 EUR de versement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps demande l'intégration DSI et comment évaluer le ROI réel ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'architecture conteneurisée se déploie en 48 heures via flux e-mail sécurisé dès le premier jour ou API REST. Un pilote en double aveugle de 14 jours sur 1 000 dossiers historiques permet de mesurer concrètement le gain de délai et le coulage évité par rapport au BPO (~42 EUR/dossier)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment accéder au Dossier d'Architecture Technique (DAT) ou à une démonstration ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les démonstrations en direct et la documentation technique détaillée (DAT v6.0) sont délivrées exclusivement en session privée après signature d'un accord de confidentialité (NDA) via charifi.hassan@gmail.com."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <style>
   :root {
     --ink: #071621;
@@ -1351,6 +1447,320 @@
   }
 
   /* =========================================================
+     ROI SIMULATOR, DORA CHECKLIST & EXECUTIVE FAQ
+     ========================================================= */
+  .sim-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  .sim-card {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: clamp(22px, 3vw, 34px);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 22px;
+    min-width: 0;
+  }
+
+  .sim-card > div {
+    min-width: 0;
+  }
+
+  .sim-card .btn {
+    white-space: normal;
+    line-height: 1.35;
+    text-align: center;
+    padding: 13px 16px;
+    width: 100%;
+  }
+
+  .sim-card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .sim-card-head h3 {
+    font-family: var(--font-serif);
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin: 0 0 6px;
+    color: var(--ink);
+  }
+
+  .sim-card-head p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink-muted);
+  }
+
+  .sim-pill {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--emerald);
+    background: var(--emerald-soft);
+    border: 1px solid rgba(0, 106, 78, 0.22);
+    padding: 6px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sim-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .sim-preset-btn {
+    font-family: var(--font-sans);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 7px 12px;
+    border-radius: 8px;
+    background: var(--bg-alabaster);
+    color: var(--ink-muted);
+    border: 1px solid var(--line-strong);
+    cursor: pointer;
+    transition: all 160ms var(--ease);
+  }
+
+  .sim-preset-btn:hover,
+  .sim-preset-btn.is-active {
+    background: var(--emerald-soft);
+    color: var(--emerald-deep);
+    border-color: var(--emerald);
+  }
+
+  .sim-control {
+    display: grid;
+    gap: 8px;
+  }
+
+  .sim-control-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .sim-control-val {
+    font-family: var(--font-mono);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--emerald-deep);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sim-range {
+    width: 100%;
+    accent-color: var(--emerald);
+    cursor: pointer;
+    height: 6px;
+  }
+
+  .sim-bars {
+    display: grid;
+    gap: 12px;
+    background: var(--bg-alabaster);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+  }
+
+  .sim-bar-row {
+    display: grid;
+    gap: 6px;
+  }
+
+  .sim-bar-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sim-bar-track {
+    height: 10px;
+    border-radius: 999px;
+    background: #E2E9EC;
+    overflow: hidden;
+  }
+
+  .sim-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 240ms var(--ease);
+  }
+
+  .sim-results-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .sim-kpi {
+    background: var(--bg-alabaster);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+
+  .sim-kpi.highlight {
+    background: var(--emerald-soft);
+    border-color: rgba(0, 106, 78, 0.25);
+  }
+
+  .sim-kpi-lbl {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink-muted);
+    margin-bottom: 4px;
+  }
+
+  .sim-kpi-num {
+    font-family: var(--font-mono);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sim-kpi.highlight .sim-kpi-num {
+    color: var(--emerald-deep);
+  }
+
+  .dora-list {
+    display: grid;
+    gap: 10px;
+  }
+
+  .dora-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--bg-alabaster);
+    border: 1px solid var(--line);
+    cursor: pointer;
+    transition: border-color 160ms var(--ease), background-color 160ms var(--ease);
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+  }
+
+  .dora-item:hover {
+    border-color: var(--emerald);
+  }
+
+  .dora-item.is-checked {
+    background: var(--emerald-soft);
+    border-color: rgba(0, 106, 78, 0.35);
+    color: var(--ink);
+  }
+
+  .dora-item input {
+    margin-top: 2px;
+    width: 17px;
+    height: 17px;
+    accent-color: var(--emerald);
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  .dora-verdict {
+    font-size: 13px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--ink);
+    color: rgba(235, 244, 248, 0.92);
+    line-height: 1.5;
+  }
+
+  .sim-footnote {
+    font-size: 12px;
+    color: var(--ink-subtle);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  .faq-list {
+    max-width: 920px;
+    margin: 0 auto;
+    display: grid;
+    gap: 12px;
+  }
+
+  .faq-item {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 0 22px;
+    transition: border-color 180ms var(--ease), box-shadow 180ms var(--ease);
+  }
+
+  .faq-item[open] {
+    border-color: rgba(0, 106, 78, 0.35);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 18px 0;
+    font-weight: 700;
+    font-size: 15.5px;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+  }
+
+  .faq-item summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-item summary::after {
+    content: "+";
+    font-family: var(--font-mono);
+    font-size: 18px;
+    color: var(--emerald);
+    flex-shrink: 0;
+    transition: transform 180ms var(--ease);
+  }
+
+  .faq-item[open] summary::after {
+    content: "−";
+  }
+
+  .faq-answer {
+    padding: 0 0 18px;
+    font-size: 14.5px;
+    color: var(--ink-muted);
+    line-height: 1.65;
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+  }
+
+  /* =========================================================
      EXECUTIVE CTA BANNER & FOOTER
      ========================================================= */
   .cta-box {
@@ -1639,7 +2049,8 @@
     .pillars-grid,
     .trust-grid,
     .persona-panel.active,
-    .stages-grid {
+    .stages-grid,
+    .sim-grid {
       grid-template-columns: 1fr;
     }
     .stepper-4 {
@@ -1687,6 +2098,9 @@
     .hero-cta-row .btn {
       width: 100%;
     }
+    .sim-results-grid {
+      grid-template-columns: 1fr;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -1730,11 +2144,12 @@
 
       <nav aria-label="Navigation principale">
         <ul class="nav-links">
-          <li><a href="#apercu">Aperçu produit</a></li>
+          <li><a href="#apercu">Aperçu</a></li>
           <li><a href="#capacites">Capacités</a></li>
           <li><a href="#souverainete">Souveraineté</a></li>
-          <li><a href="#directions">Vos directions</a></li>
-          <li><a href="#deploiement">Déploiement</a></li>
+          <li><a href="#directions">Directions</a></li>
+          <li><a href="#simulateur">Simulateur ROI</a></li>
+          <li><a href="#faq">FAQ</a></li>
         </ul>
       </nav>
 
@@ -1758,7 +2173,8 @@
           <li><a href="#capacites" data-close-drawer>Capacités</a></li>
           <li><a href="#souverainete" data-close-drawer>Souveraineté</a></li>
           <li><a href="#directions" data-close-drawer>Vos directions</a></li>
-          <li><a href="#deploiement" data-close-drawer>Déploiement</a></li>
+          <li><a href="#simulateur" data-close-drawer>Simulateur ROI &amp; DORA</a></li>
+          <li><a href="#faq" data-close-drawer>Questions fréquentes</a></li>
         </ul>
         <button type="button" class="btn btn-primary" style="width:100%;" data-open-demo>Demander une démo privée</button>
       </div>
@@ -2345,6 +2761,201 @@
       </div>
     </section>
 
+    <!-- SIMULATEUR ROI & DIAGNOSTIC DORA (ENGINEERING AS MARKETING) -->
+    <section class="band" id="simulateur">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <span class="section-kicker">Auto-Évaluation Souveraine &amp; Économique</span>
+          <h2 class="section-title">Simulez votre potentiel d'économie et votre préparation DORA</h2>
+          <p class="section-sub">
+            Comparez votre coût d'instruction actuel (BPO ou gestion manuelle) à la cible souveraine HNC ENTERPRISE et vérifiez vos prérequis FSSI / EU AI Act en 60 secondes.
+          </p>
+        </div>
+
+        <div class="sim-grid">
+          <!-- Calculateur ROI -->
+          <div class="sim-card" aria-labelledby="sim-roi-title">
+            <div>
+              <div class="sim-card-head">
+                <div>
+                  <h3 id="sim-roi-title">Calculateur ROI BPO vs Souverain</h3>
+                  <p>Comparatif direct sur le coût d'instruction par dossier.</p>
+                </div>
+                <span class="sim-pill" id="simFactorPill">&divide; 11,1</span>
+              </div>
+
+              <div style="display:grid; gap:18px; margin-top:18px;">
+                <div class="sim-presets" role="group" aria-label="Profils types de volumétrie">
+                  <button type="button" class="sim-preset-btn" data-preset-vol="1000" data-preset-cost="42">Pilote 1 000 / mois</button>
+                  <button type="button" class="sim-preset-btn is-active" data-preset-vol="4000" data-preset-cost="42">TPA 4 000 / mois</button>
+                  <button type="button" class="sim-preset-btn" data-preset-vol="12000" data-preset-cost="42">Bancassureur 12 000</button>
+                </div>
+
+                <div class="sim-control">
+                  <div class="sim-control-top">
+                    <label for="simVolume">Volume mensuel de dossiers</label>
+                    <span class="sim-control-val" id="simVolumeOut">4 000 dossiers</span>
+                  </div>
+                  <input class="sim-range" id="simVolume" type="range" min="500" max="25000" step="250" value="4000">
+                </div>
+
+                <div class="sim-control">
+                  <div class="sim-control-top">
+                    <label for="simBpoCost">Coût actuel constaté (BPO / manuel)</label>
+                    <span class="sim-control-val" id="simBpoCostOut">42,00 &euro; / dossier</span>
+                  </div>
+                  <input class="sim-range" id="simBpoCost" type="range" min="18" max="65" step="1" value="42">
+                </div>
+
+                <div class="sim-bars" aria-live="polite">
+                  <div class="sim-bar-row">
+                    <div class="sim-bar-label">
+                      <span>Traitement actuel (BPO / manuel)</span>
+                      <span id="simBarBpoTxt">42,00 &euro; / dossier</span>
+                    </div>
+                    <div class="sim-bar-track">
+                      <div class="sim-bar-fill" id="simBarBpoFill" style="width:100%; background:#8D9CA8;"></div>
+                    </div>
+                  </div>
+                  <div class="sim-bar-row">
+                    <div class="sim-bar-label">
+                      <span style="color:var(--emerald-deep);">HNC ENTERPRISE (cible unitaire HT)</span>
+                      <span style="color:var(--emerald-deep);" id="simBarHncTxt">3,80 &euro; / dossier</span>
+                    </div>
+                    <div class="sim-bar-track">
+                      <div class="sim-bar-fill" id="simBarHncFill" style="width:9%; background:linear-gradient(90deg, var(--emerald), var(--teal));"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sim-results-grid" aria-live="polite">
+                  <div class="sim-kpi highlight">
+                    <div class="sim-kpi-lbl">Économie brute estimée / mois</div>
+                    <div class="sim-kpi-num" id="simMonthlyGain">152 800 &euro;</div>
+                  </div>
+                  <div class="sim-kpi highlight">
+                    <div class="sim-kpi-lbl">Économie brute estimée / an</div>
+                    <div class="sim-kpi-num" id="simAnnualGain">1 833 600 &euro;</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:grid; gap:12px;">
+              <p class="sim-footnote">
+                Ordre de grandeur hors abonnement socle et hors gains additionnels liés au coulage évité ; mesuré en double aveugle sur 1 000 dossiers historiques lors du pilote 14 jours.
+              </p>
+              <button type="button" class="btn btn-primary" id="simRoiCta">Préparer mon audit ROI 1 000 dossiers (NDA)</button>
+            </div>
+          </div>
+
+          <!-- Checklist DORA & AI Act -->
+          <div class="sim-card" aria-labelledby="sim-dora-title">
+            <div>
+              <div class="sim-card-head">
+                <div>
+                  <h3 id="sim-dora-title">Checklist FSSI · DORA &amp; EU AI Act</h3>
+                  <p>Cochez les garanties déjà effectives dans votre dispositif actuel.</p>
+                </div>
+                <span class="sim-pill" id="doraScorePill">0 / 6 couverts</span>
+              </div>
+
+              <div class="dora-list" style="margin-top:18px;" id="doraChecklist">
+                <label class="dora-item">
+                  <input type="checkbox" value="Zéro sortie Cloud US (On-Premise / Air-Gapped DORA)">
+                  <span><strong>Étanchéité DORA / RGPD</strong> &mdash; Pièces d'identité, factures et RIB traités sans flux Cloud externe tiers.</span>
+                </label>
+                <label class="dora-item">
+                  <input type="checkbox" value="Zéro calcul financier confié à un LLM (moteur déterministe)">
+                  <span><strong>Calcul déterministe</strong> &mdash; Aucun montant, aucune franchise ni aucun plafond calculés par un modèle probabiliste.</span>
+                </label>
+                <label class="dora-item">
+                  <input type="checkbox" value="Supervision humaine obligatoire & 4-Yeux (Art. 22 RGPD / Art. 14 AI Act)">
+                  <span><strong>Visa humain tracé (Art. 22 / Art. 14 AI Act)</strong> &mdash; Aucun paiement exécutoire sans contrôle humain et règle des 4-Yeux.</span>
+                </label>
+                <label class="dora-item">
+                  <input type="checkbox" value="Séparation stricte des tâches Admin / Fraude / Audit à 0,00 €">
+                  <span><strong>Ségrégation des tâches (SoD)</strong> &mdash; Profils Fraude, Admin et Audit techniquement verrouillés à 0,00 &euro; d'ordonnancement.</span>
+                </label>
+                <label class="dora-item">
+                  <input type="checkbox" value="Journal d'audit WORM horodaté scellé HMAC-SHA256">
+                  <span><strong>Piste d'audit WORM</strong> &mdash; Décisions, citations contractuelles et visas archivés de façon immuable pour l'ACPR.</span>
+                </label>
+                <label class="dora-item">
+                  <input type="checkbox" value="Export SEPA pain.001 & déploiement conteneurisé < 48 h">
+                  <span><strong>Intégration rapide &lt; 48 h</strong> &mdash; Connecteurs mail / API / XML SEPA <code>pain.001</code> sans refonte du Core Insurance.</span>
+                </label>
+              </div>
+            </div>
+
+            <div style="display:grid; gap:12px;">
+              <div class="dora-verdict" id="doraVerdictBox" aria-live="polite">
+                <strong>Diagnostic :</strong> 6 exigences souveraines à sécuriser. HNC ENTERPRISE intègre nativement ces 6 garde-fous dès le déploiement pilote.
+              </div>
+              <button type="button" class="btn btn-secondary" id="doraCta">Recevoir le DAT v6.0 adapté (NDA)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ STRUCTURÉE (AEO / GEO + FSSI / MÉTIERS) -->
+    <section class="band band-alt" id="faq">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <span class="section-kicker">Réponses Exécutives &amp; Conformité</span>
+          <h2 class="section-title">Questions fréquentes DSI, FSSI, Conformité &amp; Sinistres</h2>
+          <p class="section-sub">
+            Réponses directes sur l'architecture souveraine, la fiabilité mathématique, le cadre DORA / EU AI Act et le protocole pilote.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Comment HNC ENTERPRISE garantit-elle l'absence de fuite de données sous DORA et RGPD ?</summary>
+            <div class="faq-answer">
+              La plateforme s'exécute intégralement sur votre infrastructure interne (On-Premise ou environnement isolé Air-Gapped), avec modèles locaux et zéro appel vers un Cloud public tiers. Aucune pièce d'identité, facture ni coordonnée bancaire IBAN ne quitte votre périmètre.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Comment éviter les hallucinations de l'IA dans le calcul des indemnisations ?</summary>
+            <div class="faq-answer">
+              Les modèles d'intelligence artificielle lisent les justificatifs et citent la page exacte des Conditions Générales, mais ne calculent jamais un seul euro. Un moteur de règles déterministe exécute 100 % des montants, franchises, vétustés, plafonds et contrôles SIRET / additions de facture.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>La plateforme respecte-t-elle l'Article 22 du RGPD et l'Article 14 de l'EU AI Act ?</summary>
+            <div class="faq-answer">
+              Oui. Aucune décision exécutoire ni aucun paiement SEPA n'est émis automatiquement par le logiciel : chaque dossier reste soumis à une supervision humaine effective, avec motif opposable, courrier assuré éditable et validation tracée avant mise en règlement.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quelle séparation des rôles (SoD) protège les émissions financières ?</summary>
+            <div class="faq-answer">
+              La gouvernance repose sur des plafonds d'habilitation distincts par profil (Gestionnaire Sinistres N1 à 1 000 &euro;, Confirmé N2 à 2 500 &euro;, Supervision 4-Yeux à 25 000 &euro; avant export XML SEPA <code>pain.001</code>) et un blocage technique à 0,00 &euro; pour les profils Fraude, Administration et Audit.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quel est le délai d'intégration DSI et comment prouver le ROI avant déploiement annuel ?</summary>
+            <div class="faq-answer">
+              Les conteneurs s'intègrent en 48 heures sans modifier votre Core Insurance (flux mail sécurisé dès le premier jour ou API REST). Le pilote de 14 jours audite en double aveugle 1 000 dossiers historiques afin de quantifier objectivement le coulage évité et le gain de productivité par rapport au coût BPO de référence (~42 &euro;/dossier).
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Comment consulter le Dossier d'Architecture Technique (DAT) ou assister à une démonstration ?</summary>
+            <div class="faq-answer">
+              Les démonstrations en direct sur cas réels et la documentation technique détaillée (DAT v6.0, rapport d'audit applicatif) sont présentés exclusivement en session privée encadrée par un accord de confidentialité (NDA) via <a href="mailto:charifi.hassan@gmail.com" style="color:var(--emerald); text-decoration:underline;">charifi.hassan@gmail.com</a>.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- CTA FINAL -->
     <section class="band">
       <div class="container">
@@ -2568,6 +3179,120 @@
           setTimeout(function () { copyBtn.textContent = "Copier le récapitulatif"; }, 2200);
         });
       }
+    });
+  }
+
+  // 4. Interactive ROI calculator & DORA checklist
+  var HNC_UNIT_COST = 3.80;
+  var simVol = document.getElementById("simVolume");
+  var simBpo = document.getElementById("simBpoCost");
+  var simVolOut = document.getElementById("simVolumeOut");
+  var simBpoOut = document.getElementById("simBpoCostOut");
+  var simBarBpoTxt = document.getElementById("simBarBpoTxt");
+  var simBarHncTxt = document.getElementById("simBarHncTxt");
+  var simBarHncFill = document.getElementById("simBarHncFill");
+  var simFactorPill = document.getElementById("simFactorPill");
+  var simMonthlyGain = document.getElementById("simMonthlyGain");
+  var simAnnualGain = document.getElementById("simAnnualGain");
+  var presetBtns = Array.prototype.slice.call(document.querySelectorAll("[data-preset-vol]"));
+
+  function fmtNum(n) {
+    return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+  }
+
+  function updateRoi() {
+    if (!simVol || !simBpo) return;
+    var vol = Number(simVol.value) || 4000;
+    var bpo = Number(simBpo.value) || 42;
+    var unitDiff = Math.max(0, bpo - HNC_UNIT_COST);
+    var monthly = vol * unitDiff;
+    var annual = monthly * 12;
+    var factor = bpo / HNC_UNIT_COST;
+    var pctHnc = Math.max(5, Math.min(40, (HNC_UNIT_COST / bpo) * 100));
+
+    simVolOut.textContent = fmtNum(vol) + " dossiers";
+    simBpoOut.textContent = bpo.toFixed(2).replace(".", ",") + " \u20AC / dossier";
+    simBarBpoTxt.textContent = bpo.toFixed(2).replace(".", ",") + " \u20AC / dossier";
+    simBarHncTxt.textContent = HNC_UNIT_COST.toFixed(2).replace(".", ",") + " \u20AC / dossier";
+    simBarHncFill.style.width = pctHnc.toFixed(1) + "%";
+    simFactorPill.textContent = "\u00F7 " + factor.toFixed(1).replace(".", ",");
+    simMonthlyGain.textContent = fmtNum(monthly) + " \u20AC";
+    simAnnualGain.textContent = fmtNum(annual) + " \u20AC";
+  }
+
+  if (simVol && simBpo) {
+    simVol.addEventListener("input", function () {
+      presetBtns.forEach(function (b) { b.classList.remove("is-active"); });
+      updateRoi();
+    });
+    simBpo.addEventListener("input", updateRoi);
+    presetBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        presetBtns.forEach(function (b) { b.classList.remove("is-active"); });
+        btn.classList.add("is-active");
+        simVol.value = btn.getAttribute("data-preset-vol");
+        simBpo.value = btn.getAttribute("data-preset-cost");
+        updateRoi();
+      });
+    });
+    updateRoi();
+  }
+
+  var doraList = document.getElementById("doraChecklist");
+  var doraScorePill = document.getElementById("doraScorePill");
+  var doraVerdictBox = document.getElementById("doraVerdictBox");
+  var doraInputs = doraList ? Array.prototype.slice.call(doraList.querySelectorAll('input[type="checkbox"]')) : [];
+
+  function updateDora() {
+    if (!doraInputs.length) return;
+    var checked = 0;
+    doraInputs.forEach(function (cb) {
+      var lbl = cb.closest(".dora-item");
+      if (cb.checked) {
+        checked += 1;
+        if (lbl) lbl.classList.add("is-checked");
+      } else if (lbl) {
+        lbl.classList.remove("is-checked");
+      }
+    });
+    var missing = doraInputs.length - checked;
+    doraScorePill.textContent = checked + " / " + doraInputs.length + " couverts";
+    if (missing === 0) {
+      doraVerdictBox.innerHTML = "<strong>Diagnostic :</strong> Votre cahier des charges vise les 6 garde-fous souverains. Demandez le DAT v6.0 sous NDA pour valider l'alignement technique complet.";
+    } else {
+      doraVerdictBox.innerHTML = "<strong>Diagnostic :</strong> " + missing + " exigence(s) souveraine(s) reste(nt) \u00E0 verrouiller. HNC ENTERPRISE embarque nativement ces " + missing + " garde-fous d\u00E8s le pilote.";
+    }
+  }
+
+  doraInputs.forEach(function (cb) {
+    cb.addEventListener("change", updateDora);
+  });
+  updateDora();
+
+  var simRoiCta = document.getElementById("simRoiCta");
+  var doraCta = document.getElementById("doraCta");
+  var fScope = document.getElementById("fScope");
+  var fOrg = document.getElementById("fOrg");
+
+  if (simRoiCta && fScope) {
+    simRoiCta.addEventListener("click", function () {
+      var vol = simVol ? fmtNum(Number(simVol.value)) : "4 000";
+      var bpo = simBpo ? Number(simBpo.value).toFixed(2).replace(".", ",") : "42,00";
+      var annual = simAnnualGain ? simAnnualGain.textContent : "";
+      if (fOrg) fOrg.value = "Direction des Sinistres";
+      fScope.value = "Pilote ROI double aveugle (1 000 dossiers / 14 j) — Simulation : " + vol + " dossiers/mois vs " + bpo + " €/dossier (gain brut indicatif " + annual + "/an).";
+      openModal();
+    });
+  }
+
+  if (doraCta && fScope) {
+    doraCta.addEventListener("click", function () {
+      var gaps = doraInputs.filter(function (cb) { return !cb.checked; }).map(function (cb) { return cb.value; });
+      if (fOrg) fOrg.value = "Conformité, Risques & Audit";
+      fScope.value = gaps.length
+        ? "Revue DORA / FSSI & DAT v6.0 (NDA) — Priorités à couvrir : " + gaps.join(" ; ") + "."
+        : "Revue architecture complète DORA / EU AI Act & remise DAT v6.0 sous NDA.";
+      openModal();
     });
   }
 })();

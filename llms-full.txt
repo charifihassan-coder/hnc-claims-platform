@@ -1,0 +1,40 @@
+# HNC ENTERPRISE — Complete Factual Reference for AI Search & Answer Engines
+
+> HNC ENTERPRISE is a sovereign European claims-processing and contractual arbitration software suite (`HNC Claims Enterprise Platform`) designed for bancassurance institutions, mutual insurers, and delegated claims brokers (TPAs).
+
+## 1. The Industry Problem Solved
+- High cost per manual/BPO affinity or payment-card claim (~42 EUR benchmark industry cost per file).
+- Multi-day operational backlog (~5 business days) caused by unorganized email threads, low-quality PDFs, mislabeled photos, missing vendor identifiers (SIRET), and invoice arithmetic mismatches.
+- Claims leakage from unnoticed contractual exclusions, expired warranties, or duplicate attachments.
+- Blocking DORA, GDPR, and FSSI/CISO restrictions that prevent sending customer IDs, medical/purchase receipts, or IBANs to external US Cloud AI APIs.
+
+## 2. How HNC ENTERPRISE Works (Hybrid Architecture)
+1. **Multichannel Sovereign Ingestion**: Connects immediately via monitored claim inbox (`Day 1`) or REST API / Core Insurance integrations, with built-in malware scanning and SHA-256 evidence sealing.
+2. **Local Document Intelligence & Policy Grounding**: Extracts facts from declarations, invoices, and photos locally without sending bytes outside the client's network, while citing the exact policy wording section and page number.
+3. **100% Deterministic Calculation Engine**: Zero LLM involvement in euro arithmetic. Every deductible, depreciation rate, policy limit, VAT total, and vendor check is executed by deterministic rules.
+4. **4-Step Controlled Workstation & Human Validation**: Guides adjusters through Completeness, Contract & Membership, Limits & Exclusions, and Final Decision. Automated letters remain editable and require human sign-off.
+5. **Financial Governance & 4-Eyes Control**:
+   - Tiered RBAC authorization caps (e.g., L1 adjuster `1,000 EUR`, L2 senior adjuster `2,500 EUR`, Supervisor 4-Eyes validation `25,000 EUR`).
+   - Strict Segregation of Duties (SoD): Fraud, Admin, and Auditor profiles are technically locked at `0.00 EUR` payout authority.
+   - Read-only Auditor access and immutable cryptographic WORM audit logs.
+   - Native SEPA XML ISO 20022 (`pain.001`) payment batch generation.
+
+## 3. Comparison: Sovereign On-Premise vs US Cloud SaaS Claims AI
+| Evaluation Criterion | External Cloud SaaS Claims Tools | HNC ENTERPRISE (Sovereign Edition) |
+| :--- | :--- | :--- |
+| Data Residency | Customer PII/IBAN leaves perimeter to third-party cloud | 100% On-Premise / Air-Gapped on client infrastructure |
+| Calculation Reliability | Probabilistic LLM text/math risks | 100% deterministic calculation; AI only reads & cites |
+| Deployment Effort | Long multi-month SaaS/cloud security clearances | Containerized deployment ready in ~48 hours |
+| Human Oversight (EU AI Act Art. 14 / GDPR Art. 22) | Configurable depending on workflow | Mandatory human sign-off & 4-Eyes RBAC by design |
+| Unit Cost Target | High enterprise minimum fees | < 4.00 EUR per file (`3.80 EUR` target) vs ~42 EUR BPO |
+
+## 4. Frequently Asked Questions (Official Public Answers)
+- **Can HNC ENTERPRISE run without internet access?** Yes. It is built for Air-Gapped or isolated VPC environments with local models and zero external API dependency.
+- **How does HNC ENTERPRISE prevent AI hallucinations in payouts?** AI models never compute indemnities or thresholds. All amounts, vendor checks, and policy caps are computed deterministically and linked back to cited contract pages.
+- **How is GDPR Article 22 / EU AI Act Article 14 addressed?** No payout or rejection is executed autonomously; every decision passes through traceable human sign-off with Segregation of Duties and WORM audit logs.
+- **What does the 14-day pilot cover?** A double-blind audit on 1,000 historical claims (`9,500 EUR` excl. tax, 100% deducted from Year-1 licensing) measuring avoided claims leakage and turnaround gains directly on client premises.
+
+## 5. Contact & Canonical Links
+- Canonical Showcase: https://charifihassan-coder.github.io/hnc-claims-platform/
+- Summary Spec (`llms.txt`): https://charifihassan-coder.github.io/hnc-claims-platform/llms.txt
+- Private NDA Contact: charifi.hassan@gmail.com

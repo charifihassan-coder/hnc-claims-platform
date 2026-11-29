@@ -1,0 +1,24 @@
+# HNC ENTERPRISE
+
+> Sovereign, 100% On-Premise and Air-Gapped claims instruction, contractual arbitration, and 4-Eyes financial governance platform built for European bancassurance, mutual insurers, and third-party administrators (TPAs).
+
+## Key Positioning
+- **Brand**: HNC ENTERPRISE (`HNC Claims Enterprise Platform`)
+- **Primary Use Case**: Pre-analysis, multi-document verification, deterministic indemnity calculation, fraud anomaly flagging, and 4-Eyes payment governance for affinity, payment card, extended warranty, and IARD claims.
+- **Deployment Model**: 100% On-Premise / Air-Gapped containers (zero outbound US Cloud calls, zero external telemetry, 48-hour container integration).
+- **Hybrid AI + Deterministic Architecture**: Local multimodal AI reads unstructured claims documents and cites exact policy clauses with page numbers; 100% deterministic code computes amounts, deductibles, depreciation, and caps (zero AI math hallucinations).
+- **Compliance & Governance**: Engineered for EU DORA (2022/2554), GDPR (Article 22), ACPR auditability, and EU AI Act (Articles 14 & 50) — mandatory human sign-off, strict Segregation of Duties (SoD), 4-Eyes threshold control, WORM HMAC-SHA256 audit logs, and native SEPA ISO 20022 (`pain.001`) XML export.
+
+## Unit Economics & Pilot Benchmark
+- **Instruction Cost**: < 4.00 EUR per claim (`3.80 EUR` excl. tax target) compared to ~42 EUR manual/BPO industry cost.
+- **Turnaround**: Sub-second deterministic Golden Pass pre-check (< 10 s end-to-end pre-qualification) vs ~5 business days in manual queues.
+- **Enterprise Pilot**: 14-day double-blind ROI evaluation on 1,000 historical claims (9,500 EUR excl. tax, 100% credited to Year-1 license).
+
+## Public Pages & Tools
+- [Executive Showcase (French)](https://charifihassan-coder.github.io/hnc-claims-platform/): Product overview, functional previews, executive stakeholder views, interactive ROI & DORA readiness simulator, and FAQ.
+- [Complete LLM Context Dossier](https://charifihassan-coder.github.io/hnc-claims-platform/llms-full.txt): Detailed factual matrix (architecture principles, compliance mapping, comparison vs US Cloud SaaS, and FAQ).
+
+## Private Evaluation (NDA)
+- **Author**: Hassan CHARIFI
+- **Contact**: charifi.hassan@gmail.com
+- **Policy**: Live product demonstrations and technical architecture security dossiers (DAT) are shared exclusively under mutual NDA.
